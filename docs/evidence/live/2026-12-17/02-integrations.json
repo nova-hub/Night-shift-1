@@ -1,0 +1,247 @@
+{
+  "ok": true,
+  "generatedAt": "2026-12-17T08:24:49.968Z",
+  "tirion": {
+    "ok": true,
+    "available": true,
+    "cli": {
+      "command": "tirion",
+      "version": "0.5.0.983+a793bae22837"
+    },
+    "authentication": {
+      "configured": true,
+      "providers": [
+        "google",
+        "llamacpp",
+        "lmstudio",
+        "ollama",
+        "omlx",
+        "vllm"
+      ],
+      "providerCount": 6
+    },
+    "buildRole": {
+      "role": null,
+      "profile": null,
+      "baseModel": null,
+      "source": null
+    },
+    "recentSessions": [
+      {
+        "id": "sess_04bce3e3def5a9a2",
+        "status": "completed",
+        "started": "46m",
+        "branch": "main",
+        "provider": "google",
+        "events": 23,
+        "task": "Reply with exactly: NIGHT_SHIFT_TIRION_CONFIG_OK"
+      },
+      {
+        "id": "sess_445f026919d60b09",
+        "status": "completed",
+        "started": "48m",
+        "branch": "main",
+        "provider": "google",
+        "events": 14,
+        "task": "Reply with exactly: TIRION_OK"
+      },
+      {
+        "id": "sess_7af5de85d53af59d",
+        "status": "completed",
+        "started": "48m",
+        "branch": "main",
+        "provider": "google",
+        "events": 10,
+        "task": "Reply with exactly: TIRION_OK"
+      },
+      {
+        "id": "sess_5bca335b83e678ec",
+        "status": "cancelled",
+        "started": "50m",
+        "branch": "main",
+        "provider": "google",
+        "events": 13,
+        "task": "Reply with exactly: TIRION_OK"
+      },
+      {
+        "id": "sess_5554865f74feb6c5",
+        "status": "failed",
+        "started": "18h",
+        "branch": "main",
+        "provider": "google",
+        "events": 20,
+        "task": "Read this repo and explain in 5 bullets what this Night Shift project does"
+      },
+      {
+        "id": "sess_29c65525c7afc594",
+        "status": "failed",
+        "started": "18h",
+        "branch": "-",
+        "provider": "openai",
+        "events": 11,
+        "task": "Read the entire Night Shift Hackathon project repository. Explain what this project is about, what needs to be built, and give me a step-by-step plan to complet…"
+      }
+    ],
+    "headlessReady": true,
+    "completedSessions": 3,
+    "honestStatus": "Tirion CLI 0.5.0.983+a793bae22837 is available; google, llamacpp, lmstudio, ollama, omlx, vllm authentication configured. 3 completed session(s) in recent history.",
+    "errors": [],
+    "checkedAt": "2026-12-17T08:24:43.971Z",
+    "evidence": [
+      "tirion --version",
+      "tirion providers list",
+      "tirion config show roles.build --json",
+      "tirion sessions list"
+    ]
+  },
+  "omega": {
+    "ok": true,
+    "available": true,
+    "model": "nightshift-offline:planner",
+    "offline": true,
+    "source": "offline-default",
+    "agents": [
+      "night-auditor",
+      "morning-reporter"
+    ],
+    "appReady": true,
+    "entryPoint": "createOmega() + app.run()",
+    "honestStatus": "Omega is running with the deterministic offline provider; no paid key is required.",
+    "checkedAt": "2026-12-17T08:24:44.604Z"
+  },
+  "sonar": {
+    "ok": true,
+    "source": "SonarCloud public API (live fetch)",
+    "authenticated": false,
+    "hostUrl": "https://sonarcloud.io",
+    "projectKey": "nova-hub_night-shift",
+    "branch": "main",
+    "fetchedAt": "2026-12-17T08:24:44.235Z",
+    "qualityGate": {
+      "status": "OK",
+      "conditions": [
+        {
+          "metricKey": "new_reliability_rating",
+          "comparator": "GT",
+          "errorThreshold": "1",
+          "actualValue": "1",
+          "status": "OK"
+        },
+        {
+          "metricKey": "new_security_rating",
+          "comparator": "GT",
+          "errorThreshold": "1",
+          "actualValue": "1",
+          "status": "OK"
+        },
+        {
+          "metricKey": "new_maintainability_rating",
+          "comparator": "GT",
+          "errorThreshold": "1",
+          "actualValue": "1",
+          "status": "OK"
+        },
+        {
+          "metricKey": "new_duplicated_lines_density",
+          "comparator": "GT",
+          "errorThreshold": "3",
+          "actualValue": "0.0",
+          "status": "OK"
+        },
+        {
+          "metricKey": "new_security_hotspots_reviewed",
+          "comparator": "LT",
+          "errorThreshold": "100",
+          "actualValue": "100.0",
+          "status": "OK"
+        }
+      ]
+    },
+    "measures": {
+      "bugs": 0,
+      "vulnerabilities": 0,
+      "codeSmells": 0,
+      "coverage": null,
+      "duplicatedLinesDensity": 0,
+      "duplicatedBlocks": 0,
+      "duplicatedLines": 0,
+      "securityHotspots": 0,
+      "securityHotspotsReviewed": 100,
+      "reliabilityRating": 1,
+      "securityRating": 1,
+      "maintainabilityRating": 1,
+      "securityReviewRating": 1,
+      "ncloc": 1004,
+      "technicalDebtMinutes": 0,
+      "complexity": 261,
+      "cognitiveComplexity": 237,
+      "alertStatus": null
+    },
+    "ratings": {
+      "reliability": "A",
+      "security": "A",
+      "maintainability": "A",
+      "securityReview": "A"
+    },
+    "issues": [],
+    "issuesTotal": 0,
+    "issuesAvailable": true,
+    "hotspots": [],
+    "hotspotsTotal": 0,
+    "hotspotsAvailable": true,
+    "errors": [],
+    "honestStatus": "Live SonarQube/SonarCloud data fetched from the public project API.",
+    "scopeNote": "SonarCloud indexes the GitHub project nova-hub_night-shift on branch 'main'. It does NOT index the local demo workspace; local repairs are verified with tests and re-scans until pushed and scanned.",
+    "summary": {
+      "available": true,
+      "gate": "OK",
+      "bugs": 0,
+      "vulnerabilities": 0,
+      "codeSmells": 0,
+      "duplication": 0,
+      "hotspots": 0,
+      "issuesTotal": 0,
+      "ratings": {
+        "reliability": "A",
+        "security": "A",
+        "maintainability": "A",
+        "securityReview": "A"
+      },
+      "ncloc": 1004,
+      "fetchedAt": "2026-12-17T08:24:44.235Z",
+      "note": "Live SonarQube/SonarCloud data fetched from the public project API."
+    },
+    "config": {
+      "hostUrl": "https://sonarcloud.io",
+      "projectKey": "nova-hub_night-shift",
+      "branch": "main",
+      "authenticated": false,
+      "tokenPresent": "[REDACTED]"
+    }
+  },
+  "chain": [
+    {
+      "from": "Tirion",
+      "to": "Omega",
+      "role": "workflow orchestration / task handoff",
+      "status": "verified"
+    },
+    {
+      "from": "Omega",
+      "to": "Repair pipeline",
+      "role": "planning and morning reporting via app.run()",
+      "status": "verified"
+    },
+    {
+      "from": "Repair pipeline",
+      "to": "SonarQube",
+      "role": "live quality gate verification on GitHub main",
+      "status": "verified"
+    }
+  ],
+  "notes": [
+    "Real Tirion CLI checks run only on explicit refresh or verification actions.",
+    "No API keys, auth output, or token values are returned to the browser.",
+    "SonarCloud indexes GitHub main, not the isolated local demo workspace."
+  ]
+}

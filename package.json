@@ -1,0 +1,26 @@
+﻿{
+  "name": "night-shift",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NIGHT SHIFT — Final Competition Edition: genuine Tirion + Omega orchestration, safe autonomous repair, live Sonar intelligence, and crash-safe recovery.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "dev": "node src/index.mjs --demo --target ./sample-repo",
+    "demo": "node src/index.mjs --demo --target ./sample-repo",
+    "demo:crash": "node src/index.mjs --demo --target ./sample-repo --crash-after 2",
+    "demo:resume": "node src/index.mjs --demo --target ./sample-repo",
+    "ui": "node src/server.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test --test-reporter spec tests/*.test.mjs",
+    "lint": "node scripts/lint.mjs",
+    "build": "node scripts/build.mjs",
+    "verify": "npm run check && npm run lint && npm test && npm run build"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.4.1"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "ok": true,
+  "source": "SonarCloud public API (live fetch)",
+  "authenticated": false,
+  "hostUrl": "https://sonarcloud.io",
+  "projectKey": "nova-hub_night-shift",
+  "branch": "main",
+  "fetchedAt": "2026-12-17T08:25:53.505Z",
+  "qualityGate": {
+    "status": "OK",
+    "conditions": [
+      {
+        "metricKey": "new_reliability_rating",
+        "comparator": "GT",
+        "errorThreshold": "1",
+        "actualValue": "1",
+        "status": "OK"
+      },
+      {
+        "metricKey": "new_security_rating",
+        "comparator": "GT",
+        "errorThreshold": "1",
+        "actualValue": "1",
+        "status": "OK"
+      },
+      {
+        "metricKey": "new_maintainability_rating",
+        "comparator": "GT",
+        "errorThreshold": "1",
+        "actualValue": "1",
+        "status": "OK"
+      },
+      {
+        "metricKey": "new_duplicated_lines_density",
+        "comparator": "GT",
+        "errorThreshold": "3",
+        "actualValue": "0.0",
+        "status": "OK"
+      },
+      {
+        "metricKey": "new_security_hotspots_reviewed",
+        "comparator": "LT",
+        "errorThreshold": "100",
+        "actualValue": "100.0",
+        "status": "OK"
+      }
+    ]
+  },
+  "measures": {
+    "bugs": 0,
+    "vulnerabilities": 0,
+    "codeSmells": 0,
+    "coverage": null,
+    "duplicatedLinesDensity": 0,
+    "duplicatedBlocks": 0,
+    "duplicatedLines": 0,
+    "securityHotspots": 0,
+    "securityHotspotsReviewed": 100,
+    "reliabilityRating": 1,
+    "securityRating": 1,
+    "maintainabilityRating": 1,
+    "securityReviewRating": 1,
+    "ncloc": 1004,
+    "technicalDebtMinutes": 0,
+    "complexity": 261,
+    "cognitiveComplexity": 237,
+    "alertStatus": null
+  },
+  "ratings": {
+    "reliability": "A",
+    "security": "A",
+    "maintainability": "A",
+    "securityReview": "A"
+  },
+  "issues": [],
+  "issuesTotal": 0,
+  "issuesAvailable": true,
+  "hotspots": [],
+  "hotspotsTotal": 0,
+  "hotspotsAvailable": true,
+  "errors": [],
+  "honestStatus": "Live SonarQube/SonarCloud data fetched from the public project API.",
+  "scopeNote": "SonarCloud indexes the GitHub project nova-hub_night-shift on branch 'main'. It does NOT index the local demo workspace; local repairs are verified with tests and re-scans until pushed and scanned.",
+  "summary": {
+    "available": true,
+    "gate": "OK",
+    "bugs": 0,
+    "vulnerabilities": 0,
+    "codeSmells": 0,
+    "duplication": 0,
+    "hotspots": 0,
+    "issuesTotal": 0,
+    "ratings": {
+      "reliability": "A",
+      "security": "A",
+      "maintainability": "A",
+      "securityReview": "A"
+    },
+    "ncloc": 1004,
+    "fetchedAt": "2026-12-17T08:25:53.505Z",
+    "note": "Live SonarQube/SonarCloud data fetched from the public project API."
+  }
+}

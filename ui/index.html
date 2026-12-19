@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>Night Shift — Autonomous AI Command Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=3" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-aurora" aria-hidden="true"><span class="aurora a1"></span><span class="aurora a2"></span><span class="aurora a3"></span></div>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="brand-mark-core"></span>
+        </div>
+        <div>
+          <div class="brand-name">NIGHT SHIFT</div>
+          <div class="brand-sub">Autonomous AI Command Center</div>
+        </div>
+      </div>
+
+      <nav id="nav" class="nav" aria-label="Product pages"></nav>
+
+      <div class="sidebar-foot">
+        <div class="status-line"><span id="sidebar-dot" class="dot"></span><span id="sidebar-status">Checking runtime…</span></div>
+        <div class="sidebar-note">The AI engineering team that never sleeps.</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-copy">
+          <p class="eyebrow" id="page-eyebrow">Autonomous Engineering Intelligence</p>
+          <h1 id="page-title">Command Center</h1>
+          <p class="sub" id="page-subtitle">Real runs, real checkpoints, real reports.</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="source-badge" id="source-badge" title="Data source">Live local data</div>
+          <button class="btn btn-ghost" type="button" data-global="refresh" aria-label="Refresh current page">↻ Refresh</button>
+        </div>
+      </header>
+
+      <div class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"></div>
+
+      <section id="page-root" class="page-root" aria-live="polite">
+        <div class="loading-card"><span class="spinner"></span> Initializing command systems…</div>
+      </section>
+
+      <footer class="app-footer">
+        <span>NIGHT SHIFT / Built with Tirion / Runs on Omega / Checked with SonarQube</span>
+        <span id="footer-clock">—</span>
+      </footer>
+    </main>
+  </div>
+
+  <div id="toast-stack" class="toast-stack" role="status" aria-live="polite"></div>
+  <div id="modal-root" class="modal-root" hidden></div>
+
+  <script type="module">
+    import * as NSViz from '/viz.js?v=3';
+    window.NSViz = NSViz;
+  </script>
+  <script src="/app.js?v=3" defer></script>
+</body>
+</html>

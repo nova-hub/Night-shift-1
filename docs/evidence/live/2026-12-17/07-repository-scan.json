@@ -1,0 +1,254 @@
+{
+  "ok": true,
+  "scannedAt": "2026-12-17T08:26:25.726Z",
+  "scans": [
+    {
+      "name": "outdated_deps",
+      "ok": true,
+      "count": 2,
+      "note": "Found 2 outdated dependency(ies)"
+    },
+    {
+      "name": "npm_audit",
+      "ok": false,
+      "count": 0,
+      "note": "npm audit unavailable: {\n  \"error\": {\n    \"code\": \"ENOLOCK\",\n    \"summary\": \"This command requires an existing lockfile.\",\n    \"detail\": \"Try creating one first with: npm i --package-"
+    },
+    {
+      "name": "todos",
+      "ok": true,
+      "count": 3,
+      "note": "Found 3 TODO/FIXME item(s)"
+    },
+    {
+      "name": "missing_scripts",
+      "ok": true,
+      "count": 0,
+      "note": "Recommended scripts present"
+    },
+    {
+      "name": "missing_tests",
+      "ok": true,
+      "count": 1,
+      "note": "Found 1 untested export(s)"
+    },
+    {
+      "name": "code_patterns",
+      "ok": true,
+      "count": 0,
+      "note": "No static code smell patterns matched"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-7d7edde0ca",
+      "type": "outdated_dep",
+      "title": "Outdated dependency chalk",
+      "category": "maintainability",
+      "severity": "low",
+      "trust": "confirmed",
+      "trustLabel": "Confirmed finding",
+      "source": "npm outdated",
+      "observedAt": "2026-12-17T08:26:25.725Z",
+      "evidence": {
+        "type": "outdated_dep",
+        "name": "chalk",
+        "current": null,
+        "wanted": "4.1.2",
+        "latest": "6.0.1",
+        "severity": "low",
+        "scanner": "npm outdated"
+      },
+      "rootCause": "chalk resolves to unknown; the registry reports wanted 4.1.2 and latest 6.0.1. The manifest range or pin is behind the published version.",
+      "recommendedAction": "Review the release notes and update the declared range deliberately; verify with tests and lint rather than blind npm audit fix.",
+      "verification": {
+        "status": "unverified",
+        "label": "Scanner-confirmed; local verification pending",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": null,
+      "line": null
+    },
+    {
+      "id": "F-6d6895174f",
+      "type": "outdated_dep",
+      "title": "Outdated dependency lodash",
+      "category": "maintainability",
+      "severity": "low",
+      "trust": "confirmed",
+      "trustLabel": "Confirmed finding",
+      "source": "npm outdated",
+      "observedAt": "2026-12-17T08:26:25.725Z",
+      "evidence": {
+        "type": "outdated_dep",
+        "name": "lodash",
+        "current": null,
+        "wanted": "4.17.20",
+        "latest": "4.18.1",
+        "severity": "low",
+        "scanner": "npm outdated"
+      },
+      "rootCause": "lodash resolves to unknown; the registry reports wanted 4.17.20 and latest 4.18.1. The manifest range or pin is behind the published version.",
+      "recommendedAction": "Review the release notes and update the declared range deliberately; verify with tests and lint rather than blind npm audit fix.",
+      "verification": {
+        "status": "unverified",
+        "label": "Scanner-confirmed; local verification pending",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": null,
+      "line": null
+    },
+    {
+      "id": "F-ec558f7d00",
+      "type": "todo",
+      "title": "TODO in README.md:5",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "repository static scan (TODO/FIXME)",
+      "observedAt": "2026-12-17T08:26:25.725Z",
+      "evidence": {
+        "type": "todo",
+        "file": "README.md",
+        "line": 5,
+        "tag": "TODO",
+        "text": "(no description)",
+        "scanner": "repository static scan (TODO/FIXME)"
+      },
+      "rootCause": "TODO marker at README.md:5 is a tracked unfinished engineering task: (no description).",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "README.md",
+      "line": 5
+    },
+    {
+      "id": "F-a16f9171ae",
+      "type": "todo",
+      "title": "TODO in src/index.js:2",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "repository static scan (TODO/FIXME)",
+      "observedAt": "2026-12-17T08:26:25.725Z",
+      "evidence": {
+        "type": "todo",
+        "file": "src/index.js",
+        "line": 2,
+        "tag": "TODO",
+        "text": "handle non-number inputs",
+        "scanner": "repository static scan (TODO/FIXME)"
+      },
+      "rootCause": "TODO marker at src/index.js:2 is a tracked unfinished engineering task: handle non-number inputs.",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "src/index.js",
+      "line": 2
+    },
+    {
+      "id": "F-357b6944d4",
+      "type": "todo",
+      "title": "FIXME in src/index.js:7",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "repository static scan (TODO/FIXME)",
+      "observedAt": "2026-12-17T08:26:25.725Z",
+      "evidence": {
+        "type": "todo",
+        "file": "src/index.js",
+        "line": 7,
+        "tag": "FIXME",
+        "text": "sanitize name",
+        "scanner": "repository static scan (TODO/FIXME)"
+      },
+      "rootCause": "FIXME marker at src/index.js:7 is a tracked unfinished engineering task: sanitize name.",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "src/index.js",
+      "line": 7
+    },
+    {
+      "id": "F-0dd3b25b99",
+      "type": "missing_tests",
+      "title": "Untested export greet",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "static test-reference scan",
+      "observedAt": "2026-12-17T08:26:25.725Z",
+      "evidence": {
+        "type": "missing_tests",
+        "name": "greet",
+        "file": "src/index.js",
+        "line": 6,
+        "severity": "medium",
+        "detail": "Export 'greet' is not referenced by any discovered test file (static reference check).",
+        "evidence": {
+          "symbol": "greet",
+          "file": "src/index.js",
+          "line": 6,
+          "testFiles": [
+            "test.js"
+          ]
+        },
+        "scanner": "static test-reference scan"
+      },
+      "rootCause": "The exported symbol \"greet\" in src/index.js is not referenced in any discovered test file (static reference check, no runtime coverage claim).",
+      "recommendedAction": "Add a focused test that exercises greet.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "src/index.js",
+      "line": 6
+    }
+  ],
+  "counts": {
+    "total": 6,
+    "byTrust": {
+      "confirmed": 2,
+      "potential": 4,
+      "resolved": 0,
+      "unverified": 0
+    },
+    "bySeverity": {
+      "high": 0,
+      "medium": 4,
+      "low": 2
+    },
+    "byCategory": {
+      "security": 0,
+      "reliability": 0,
+      "maintainability": 6,
+      "dependencies": 0,
+      "testing": 0
+    },
+    "security": 0,
+    "dependencies": 2,
+    "testing": 1
+  },
+  "note": "Full scan includes npm registry checks when npm is available; failures are labeled, never reported as clean."
+}

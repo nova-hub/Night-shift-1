@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "approvalRequired": true,
+  "catalogSize": 3,
+  "audit": null,
+  "proposals": [
+    {
+      "id": "repair-add-input-validation",
+      "title": "Validate add() inputs and add regression tests",
+      "summary": "Replace the TODO in add() with an explicit finite-number guard and test non-number rejection.",
+      "risk": "low",
+      "category": "reliability",
+      "requiresApproval": true,
+      "rootCause": "add() concatenates arbitrary inputs because no type check exists; JavaScript coerces strings and arrays instead of rejecting them.",
+      "expectedImpact": "Invalid inputs throw a clear TypeError; valid numeric additions keep working and are covered by new tests.",
+      "files": [
+        "src/index.js",
+        "test.js"
+      ],
+      "status": "proposed",
+      "preconditionMet": true,
+      "blockedReason": null,
+      "diff": "--- a/src/index.js\n+++ b/src/index.js\n@@ -1,5 +1,7 @@\n export function add(a, b) {\n-  // TODO: handle non-number inputs\n+  if (typeof a !== \"number\" || typeof b !== \"number\" || !Number.isFinite(a) || !Number.isFinite(b)) {\n+    throw new TypeError(\"add expects two finite numbers\");\n+  }\n   return a + b;\n }\n \n\n--- a/test.js\n+++ b/test.js\n@@ -6,3 +6,8 @@\n   assert.equal(add(2, 3), 5);\n });\n \n+test(\"add rejects non-number inputs\", () => {\n+  assert.throws(() => add(\"2\", 3), TypeError);\n+  assert.throws(() => add(2, NaN), TypeError);\n+});\n+",
+      "additions": 8,
+      "deletions": 1,
+      "matchingFindingIds": [
+        "F-a16f9171ae"
+      ],
+      "verificationPlan": {
+        "testCommand": "npm test",
+        "lintCommand": "npm run lint",
+        "autoRollbackOnFailure": true,
+        "backupBeforeApply": true
+      }
+    },
+    {
+      "id": "repair-sanitize-greet",
+      "title": "Sanitize greet() input and test escaping",
+      "summary": "Resolve the FIXME by escaping HTML-significant characters before interpolating a name, with tests.",
+      "risk": "low",
+      "category": "security",
+      "requiresApproval": true,
+      "rootCause": "greet() concatenates caller-supplied text directly into a string; unescaped HTML characters can be rendered as markup by a consumer.",
+      "expectedImpact": "Names are HTML-escaped before interpolation; the vulnerable marker is removed and escaping behaviour is covered by tests.",
+      "files": [
+        "src/index.js",
+        "test.js",
+        "test.js"
+      ],
+      "status": "proposed",
+      "preconditionMet": true,
+      "blockedReason": null,
+      "diff": "--- a/src/index.js\n+++ b/src/index.js\n@@ -4,7 +4,12 @@\n }\n \n export function greet(name) {\n-  // FIXME: sanitize name\n-  return \"Hello \" + name;\n+  const safeName = String(name ?? \"\")\n+    .replaceAll(\"&\", \"&amp;\")\n+    .replaceAll(\"<\", \"&lt;\")\n+    .replaceAll(\">\", \"&gt;\")\n+    .replaceAll('\"', \"&quot;\")\n+    .replaceAll(\"'\", \"&#39;\");\n+  return \"Hello \" + safeName;\n }\n \n\n--- a/test.js\n+++ b/test.js\n@@ -1,6 +1,6 @@\n import test from \"node:test\";\n import assert from \"node:assert/strict\";\n-import { add } from \"./src/index.js\";\n+import { add, greet } from \"./src/index.js\";\n \n test(\"add works\", () => {\n   assert.equal(add(2, 3), 5);\n\n--- a/test.js\n+++ b/test.js\n@@ -6,3 +6,8 @@\n   assert.equal(add(2, 3), 5);\n });\n \n+test(\"greet escapes HTML characters\", () => {\n+  assert.equal(greet(\"<script>\"), \"Hello &lt;script&gt;\");\n+  assert.equal(greet(\"A & B\"), \"Hello A &amp; B\");\n+});\n+",
+      "additions": 13,
+      "deletions": 3,
+      "matchingFindingIds": [
+        "F-357b6944d4",
+        "F-0dd3b25b99"
+      ],
+      "verificationPlan": {
+        "testCommand": "npm test",
+        "lintCommand": "npm run lint",
+        "autoRollbackOnFailure": true,
+        "backupBeforeApply": true
+      }
+    },
+    {
+      "id": "repair-readme-todo",
+      "title": "Replace README TODO with maintenance guidance",
+      "summary": "Remove the stale 'Add real tests' TODO and document the existing test and lint commands.",
+      "risk": "low",
+      "category": "maintainability",
+      "requiresApproval": true,
+      "rootCause": "README still claims tests are missing even though test.js exists and npm scripts are declared.",
+      "expectedImpact": "Documentation no longer reports an outdated TODO and points maintainers to the real checks.",
+      "files": [
+        "README.md"
+      ],
+      "status": "proposed",
+      "preconditionMet": true,
+      "blockedReason": null,
+      "diff": "--- a/README.md\n+++ b/README.md\n@@ -2,6 +2,7 @@\n \n This tiny project intentionally contains a few maintenance issues for the Night Shift agents to find.\n \n-## TODO\n-- Add real tests\n+## Maintenance\n+- Tests live in `test.js`; run `npm test`\n+- Lint check: `npm run lint`\n ",
+      "additions": 3,
+      "deletions": 2,
+      "matchingFindingIds": [],
+      "verificationPlan": {
+        "testCommand": "npm test",
+        "lintCommand": "npm run lint",
+        "autoRollbackOnFailure": true,
+        "backupBeforeApply": true
+      }
+    }
+  ],
+  "ledger": {
+    "proposed": 3,
+    "verified": 0,
+    "applied": 0,
+    "rolledBack": 0,
+    "failed": 0,
+    "history": [
+      {
+        "at": "2026-12-17T08:24:43.821Z",
+        "action": "workspace_reset",
+        "ok": true,
+        "note": "Isolated demo workspace restored from tracked sample-repo fixture."
+      }
+    ]
+  },
+  "protectedPaths": [
+    "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo"
+  ],
+  "note": "Patches apply only to the isolated demo copy. Approval is required; failed verification rolls back automatically."
+}

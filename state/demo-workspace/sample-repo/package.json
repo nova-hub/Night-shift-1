@@ -1,0 +1,17 @@
+{
+  "name": "sample-repo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node -e \"console.log('lint ok')\""
+  },
+  "dependencies": {
+    "chalk": "4.1.2",
+    "lodash": "4.17.20"
+  },
+  "devDependencies": {
+    "vitest": "0.34.0"
+  }
+}

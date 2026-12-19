@@ -1,0 +1,164 @@
+{
+  "ok": true,
+  "status": "running",
+  "jobId": "audit-1797495987136",
+  "job": {
+    "id": "audit-1797495987136",
+    "kind": "competition-audit",
+    "runId": "audit-1797495987136",
+    "status": "running",
+    "startedAt": "2026-12-17T08:26:27.136Z",
+    "updatedAt": "2026-12-17T08:26:27.136Z",
+    "completedAt": null,
+    "currentStep": "workspace",
+    "targetRepo": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\state\\demo-workspace\\sample-repo",
+    "targetRepoLabel": "isolated demo copy of sample-repo",
+    "eventLogLabel": "state/audit/runs/audit-1797495987136.jsonl",
+    "steps": [
+      {
+        "id": "workspace",
+        "title": "Workspace snapshot",
+        "status": "running",
+        "startedAt": "2026-12-17T08:26:27.168Z",
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "scan",
+        "title": "Repository scan",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "findings",
+        "title": "Issue detection",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "root-cause",
+        "title": "Root cause analysis",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "propose",
+        "title": "Patch proposal",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "omega-plan",
+        "title": "Omega planning",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "tirion",
+        "title": "Tirion orchestration",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "awaiting_approval",
+        "title": "Human approval",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "patch_execution",
+        "title": "Patch execution",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "testing",
+        "title": "Testing & local re-scan",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "sonar_verify",
+        "title": "SonarQube verification",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      },
+      {
+        "id": "omega-report",
+        "title": "Morning report",
+        "status": "pending",
+        "startedAt": null,
+        "completedAt": null,
+        "durationMs": null,
+        "detail": null
+      }
+    ],
+    "events": [
+      {
+        "id": "E-2a22794e92",
+        "ts": "2026-12-17T08:26:27.146Z",
+        "jobId": "audit-1797495987136",
+        "event": "pipeline_started",
+        "level": "step",
+        "agent": "system",
+        "category": "pipeline",
+        "title": "Audit started",
+        "message": "Competition audit audit-1797495987136 initialized; Tirion enabled"
+      }
+    ],
+    "scan": null,
+    "findings": [],
+    "rootCauses": [],
+    "plan": [],
+    "proposals": [],
+    "approval": {
+      "required": true,
+      "approved": false,
+      "approvedAt": null,
+      "repairId": null
+    },
+    "omega": null,
+    "tirion": {
+      "status": "not_started",
+      "ok": false
+    },
+    "sonar": null,
+    "sonarAfter": null,
+    "sonarComparison": null,
+    "repair": null,
+    "agentSummary": "",
+    "report": null,
+    "lastError": null
+  }
+}

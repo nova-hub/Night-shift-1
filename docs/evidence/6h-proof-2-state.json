@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "runId": "night-shift-1797600142434",
+  "startedAt": "2026-12-18T13:22:22.434Z",
+  "status": "completed",
+  "targetRepo": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo",
+  "demo": false,
+  "maxCycles": 14,
+  "cycleMinutes": 30,
+  "cycle": 14,
+  "phase": "sleep",
+  "findings": [
+    {
+      "type": "outdated_dep",
+      "name": "chalk",
+      "current": null,
+      "wanted": "4.1.2",
+      "latest": "6.0.1",
+      "severity": "low"
+    },
+    {
+      "type": "outdated_dep",
+      "name": "lodash",
+      "current": null,
+      "wanted": "4.17.20",
+      "latest": "4.18.1",
+      "severity": "low"
+    },
+    {
+      "type": "todo",
+      "file": "README.md",
+      "line": 5,
+      "tag": "TODO",
+      "text": "(no description)"
+    },
+    {
+      "type": "todo",
+      "file": "src/index.js",
+      "line": 2,
+      "tag": "TODO",
+      "text": "handle non-number inputs"
+    },
+    {
+      "type": "todo",
+      "file": "src/index.js",
+      "line": 7,
+      "tag": "FIXME",
+      "text": "sanitize name"
+    }
+  ],
+  "tasks": [],
+  "currentTaskIndex": 0,
+  "completedTasks": [
+    {
+      "id": "task-1",
+      "kind": "report_outdated_dep",
+      "title": "Review outdated dependency chalk",
+      "target": "chalk",
+      "detail": "Flagged for update review (chalk). Suggested: npm install chalk@latest (after tests).",
+      "at": "2026-12-18T13:22:29.145Z",
+      "error": null
+    },
+    {
+      "id": "task-2",
+      "kind": "report_outdated_dep",
+      "title": "Review outdated dependency lodash",
+      "target": "lodash",
+      "detail": "Flagged for update review (lodash). Suggested: npm install lodash@latest (after tests).",
+      "at": "2026-12-18T13:22:30.157Z",
+      "error": null
+    },
+    {
+      "id": "task-3",
+      "kind": "report_todo",
+      "title": "Triage TODO in README.md:5",
+      "target": "README.md:5",
+      "detail": "Triaged TODO/FIXME (README.md:5) into morning report.",
+      "at": "2026-12-18T13:22:31.170Z",
+      "error": null
+    },
+    {
+      "id": "task-4",
+      "kind": "report_todo",
+      "title": "Triage TODO in src/index.js:2",
+      "target": "src/index.js:2",
+      "detail": "Triaged TODO/FIXME (src/index.js:2) into morning report.",
+      "at": "2026-12-18T13:22:32.188Z",
+      "error": null
+    },
+    {
+      "id": "task-5",
+      "kind": "report_todo",
+      "title": "Triage FIXME in src/index.js:7",
+      "target": "src/index.js:7",
+      "detail": "Triaged TODO/FIXME (src/index.js:7) into morning report.",
+      "at": "2026-12-18T13:22:33.199Z",
+      "error": null
+    }
+  ],
+  "failedTasks": [],
+  "verifications": [
+    {
+      "at": "2026-12-18T13:22:34.228Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (1.311ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 149.0817"
+    },
+    {
+      "at": "2026-12-18T13:22:35.330Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T13:22:36.252Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T13:52:40.707Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (1.2153ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 118.6677"
+    },
+    {
+      "at": "2026-12-18T13:52:41.515Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T13:52:42.188Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T14:22:46.347Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (1.1936ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 116.8037"
+    },
+    {
+      "at": "2026-12-18T14:22:47.123Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T14:22:47.849Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T14:52:52.194Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (1.0931ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 125.0405"
+    },
+    {
+      "at": "2026-12-18T14:52:53.045Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T14:52:53.726Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T15:23:01.225Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.7311ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 86.3321"
+    },
+    {
+      "at": "2026-12-18T15:23:01.816Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T15:23:02.393Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T15:53:12.975Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (1.0339ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 348.8429"
+    },
+    {
+      "at": "2026-12-18T15:53:15.373Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T15:53:17.436Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T16:23:21.853Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.889ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 86.306"
+    },
+    {
+      "at": "2026-12-18T16:23:22.541Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T16:23:23.054Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T16:53:27.730Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.7836ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 83.8837"
+    },
+    {
+      "at": "2026-12-18T16:53:28.380Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T16:53:28.978Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T17:23:33.336Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (2.4515ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 142.1676"
+    },
+    {
+      "at": "2026-12-18T17:23:34.034Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T17:23:34.636Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T17:53:42.873Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (1.1948ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 107.7506"
+    },
+    {
+      "at": "2026-12-18T17:53:43.532Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T17:53:44.080Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T18:23:53.160Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.8484ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 89.8359"
+    },
+    {
+      "at": "2026-12-18T18:23:53.863Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T18:23:54.370Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T18:53:58.078Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.7372ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 84.725"
+    },
+    {
+      "at": "2026-12-18T18:53:58.686Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T18:53:59.224Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T19:24:02.913Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.7287ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 94.8"
+    },
+    {
+      "at": "2026-12-18T19:24:03.565Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T19:24:04.027Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    },
+    {
+      "at": "2026-12-18T19:54:08.092Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.5549ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 82.6441"
+    },
+    {
+      "at": "2026-12-18T19:54:08.835Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-18T19:54:09.324Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    }
+  ],
+  "reports": [
+    {
+      "at": "2026-12-18T13:22:36.487Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 1
+    },
+    {
+      "at": "2026-12-18T13:52:42.397Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 2
+    },
+    {
+      "at": "2026-12-18T14:22:48.077Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 3
+    },
+    {
+      "at": "2026-12-18T14:52:53.890Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 4
+    },
+    {
+      "at": "2026-12-18T15:23:02.578Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 5
+    },
+    {
+      "at": "2026-12-18T15:53:17.913Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 6
+    },
+    {
+      "at": "2026-12-18T16:23:23.266Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 7
+    },
+    {
+      "at": "2026-12-18T16:53:29.157Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 8
+    },
+    {
+      "at": "2026-12-18T17:23:34.800Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 9
+    },
+    {
+      "at": "2026-12-18T17:53:44.249Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 10
+    },
+    {
+      "at": "2026-12-18T18:23:54.629Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 11
+    },
+    {
+      "at": "2026-12-18T18:53:59.391Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 12
+    },
+    {
+      "at": "2026-12-18T19:24:04.237Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 13
+    },
+    {
+      "at": "2026-12-18T19:54:09.460Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797600142434.md",
+      "cycle": 14
+    }
+  ],
+  "lastCompletedStep": "done",
+  "lastError": null,
+  "history": [],
+  "lastUpdatedAt": "2026-12-18T19:54:09.471Z",
+  "scanSummary": [
+    {
+      "name": "outdated_deps",
+      "ok": true,
+      "note": "Found 2 outdated dependency(ies)",
+      "count": 2
+    },
+    {
+      "name": "npm_audit",
+      "ok": false,
+      "note": "npm audit unavailable: {\n  \"error\": {\n    \"code\": \"ENOLOCK\",\n    \"summary\": \"This command requires an existing lockfile.\",\n    \"detail\": \"Try creating one first with: npm i --package-",
+      "count": 0
+    },
+    {
+      "name": "todos",
+      "ok": true,
+      "note": "Found 3 TODO/FIXME item(s)",
+      "count": 3
+    },
+    {
+      "name": "missing_scripts",
+      "ok": true,
+      "note": "Recommended scripts present",
+      "count": 0
+    },
+    {
+      "name": "sonarqube",
+      "ok": true,
+      "note": "SonarQube not configured (set SONARQUBE_URL, SONARQUBE_TOKEN, SONARQUBE_PROJECT_KEY to enable)",
+      "count": 0
+    }
+  ],
+  "agentSummary": "Night Shift offline mode: scan complete. Review the morning report for details."
+}

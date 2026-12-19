@@ -1,0 +1,19 @@
+{
+  "ok": false,
+  "status": "cancelled",
+  "sessionId": "sess_3a35f2e50df579a8",
+  "provider": "google",
+  "model": "gemini-3.6-flash",
+  "cost": "-",
+  "callPricing": "unknown",
+  "exitCode": 143,
+  "timedOut": false,
+  "durationMs": 62427,
+  "eventCount": 15,
+  "sessionSummary": "turn cancelled",
+  "error": "cancelled",
+  "prompt": "Reply with exactly: NIGHT_SHIFT_TIRION_OK",
+  "evidence": "Real headless Tirion session sess_3a35f2e50df579a8 retrieved with 'tirion sessions show'.",
+  "verifiedAt": "2026-12-17T08:24:50.715Z",
+  "honestStatus": "Tirion did not complete the headless call; no success is claimed."
+}

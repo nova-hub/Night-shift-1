@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "runtime": {
+    "ok": true,
+    "available": true,
+    "model": "nightshift-offline:planner",
+    "offline": true,
+    "source": "offline-default",
+    "agents": [
+      "night-auditor",
+      "morning-reporter"
+    ],
+    "appReady": true,
+    "entryPoint": "createOmega() + app.run()",
+    "honestStatus": "Omega is running with the deterministic offline provider; no paid key is required.",
+    "checkedAt": "2026-12-17T08:25:53.438Z"
+  },
+  "agents": [
+    {
+      "id": "night-auditor",
+      "role": "Night Auditor",
+      "function": "turns findings into a task plan",
+      "entry": "app.run()"
+    },
+    {
+      "id": "morning-reporter",
+      "role": "Morning Reporter",
+      "function": "writes the morning intelligence summary",
+      "entry": "app.run()"
+    }
+  ],
+  "runs": [],
+  "plan": [],
+  "note": "Offline deterministic provider is the default; a live provider is optional and failures are reported honestly."
+}

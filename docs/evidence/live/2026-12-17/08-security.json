@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "findings": [],
+  "counts": {
+    "total": 0,
+    "byTrust": {
+      "confirmed": 0,
+      "potential": 0,
+      "resolved": 0,
+      "unverified": 0
+    },
+    "bySeverity": {
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "byCategory": {
+      "security": 0,
+      "reliability": 0,
+      "maintainability": 0,
+      "dependencies": 0,
+      "testing": 0
+    },
+    "security": 0,
+    "dependencies": 0,
+    "testing": 0
+  },
+  "sonar": {
+    "available": true,
+    "gate": "OK",
+    "bugs": 0,
+    "vulnerabilities": 0,
+    "codeSmells": 0,
+    "duplication": 0,
+    "hotspots": 0,
+    "issuesTotal": 0,
+    "ratings": {
+      "reliability": "A",
+      "security": "A",
+      "maintainability": "A",
+      "securityReview": "A"
+    },
+    "ncloc": 1004,
+    "fetchedAt": "2026-12-17T08:25:53.505Z",
+    "note": "Live SonarQube/SonarCloud data fetched from the public project API."
+  },
+  "note": "Findings are scanner-confirmed or potential with source evidence; nothing is reported as resolved without verification."
+}

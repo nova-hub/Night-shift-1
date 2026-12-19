@@ -1,0 +1,748 @@
+{
+  "id": "audit-1797569301341",
+  "kind": "competition-audit",
+  "runId": "audit-1797569301341",
+  "status": "awaiting_approval",
+  "startedAt": "2026-12-18T04:48:21.341Z",
+  "updatedAt": "2026-12-18T04:48:21.341Z",
+  "completedAt": null,
+  "currentStep": "awaiting_approval",
+  "targetRepo": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\state\\demo-workspace\\sample-repo",
+  "targetRepoLabel": "isolated demo copy of sample-repo",
+  "eventLogLabel": "state/audit/runs/audit-1797569301341.jsonl",
+  "steps": [
+    {
+      "id": "workspace",
+      "title": "Workspace snapshot",
+      "status": "done",
+      "startedAt": "2026-12-18T04:48:21.387Z",
+      "completedAt": "2026-12-18T04:48:21.394Z",
+      "durationMs": 7,
+      "detail": "Existing isolated demo workspace reused"
+    },
+    {
+      "id": "scan",
+      "title": "Repository scan",
+      "status": "done",
+      "startedAt": "2026-12-18T04:48:21.398Z",
+      "completedAt": "2026-12-18T04:48:34.596Z",
+      "durationMs": 13197,
+      "detail": "6 scanners; 6 raw items"
+    },
+    {
+      "id": "findings",
+      "title": "Issue detection",
+      "status": "done",
+      "startedAt": "2026-12-18T04:48:34.599Z",
+      "completedAt": "2026-12-18T04:48:34.637Z",
+      "durationMs": 38,
+      "detail": "6 findings"
+    },
+    {
+      "id": "root-cause",
+      "title": "Root cause analysis",
+      "status": "done",
+      "startedAt": "2026-12-18T04:48:34.650Z",
+      "completedAt": "2026-12-18T04:48:34.671Z",
+      "durationMs": 21,
+      "detail": "6 deterministic root-cause notes"
+    },
+    {
+      "id": "propose",
+      "title": "Patch proposal",
+      "status": "done",
+      "startedAt": "2026-12-18T04:48:34.683Z",
+      "completedAt": "2026-12-18T04:48:34.716Z",
+      "durationMs": 33,
+      "detail": "3 proposals"
+    },
+    {
+      "id": "omega-plan",
+      "title": "Omega planning",
+      "status": "done",
+      "startedAt": "2026-12-18T04:48:34.749Z",
+      "completedAt": "2026-12-18T04:48:35.601Z",
+      "durationMs": 852,
+      "detail": "6 tasks via app.run(night-auditor)"
+    },
+    {
+      "id": "tirion",
+      "title": "Tirion orchestration",
+      "status": "done",
+      "startedAt": "2026-12-18T04:48:35.610Z",
+      "completedAt": "2026-12-18T04:49:33.063Z",
+      "durationMs": 57453,
+      "detail": "Tirion unavailable/failed; deterministic fallback used. cancelled"
+    },
+    {
+      "id": "awaiting_approval",
+      "title": "Human approval",
+      "status": "awaiting",
+      "startedAt": "2026-12-18T04:49:33.071Z",
+      "completedAt": null,
+      "durationMs": null,
+      "detail": "A human must approve a safe repair before patch execution."
+    },
+    {
+      "id": "patch_execution",
+      "title": "Patch execution",
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null,
+      "detail": null
+    },
+    {
+      "id": "testing",
+      "title": "Testing & local re-scan",
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null,
+      "detail": null
+    },
+    {
+      "id": "sonar_verify",
+      "title": "SonarQube verification",
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null,
+      "detail": null
+    },
+    {
+      "id": "omega-report",
+      "title": "Morning report",
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "durationMs": null,
+      "detail": null
+    }
+  ],
+  "events": [
+    {
+      "id": "E-5f0c12b8b9",
+      "ts": "2026-12-18T04:48:21.354Z",
+      "jobId": "audit-1797569301341",
+      "event": "pipeline_started",
+      "level": "step",
+      "agent": "system",
+      "category": "pipeline",
+      "title": "Audit started",
+      "message": "Competition audit audit-1797569301341 initialized; Tirion enabled"
+    },
+    {
+      "id": "E-eeb7f94088",
+      "ts": "2026-12-18T04:48:34.589Z",
+      "jobId": "audit-1797569301341",
+      "event": "repository_scan",
+      "level": "step",
+      "agent": "system",
+      "category": "scan",
+      "title": "Repository scan",
+      "message": "Scanned 6 sources; Sonar snapshot fetched"
+    },
+    {
+      "id": "E-47d97eee96",
+      "ts": "2026-12-18T04:48:34.621Z",
+      "jobId": "audit-1797569301341",
+      "event": "findings",
+      "level": "info",
+      "agent": "system",
+      "category": "findings",
+      "title": "Issue detection",
+      "message": "6 normalized findings with trust labels and evidence"
+    },
+    {
+      "id": "E-f2a41ad3cb",
+      "ts": "2026-12-18T04:48:34.704Z",
+      "jobId": "audit-1797569301341",
+      "event": "proposal",
+      "level": "info",
+      "agent": "system",
+      "category": "repair",
+      "title": "Patch proposal",
+      "message": "3 safe patch(es) ready for approval"
+    },
+    {
+      "id": "E-e4bd65788c",
+      "ts": "2026-12-18T04:48:35.592Z",
+      "jobId": "audit-1797569301341",
+      "event": "handoff",
+      "level": "step",
+      "agent": "night-auditor",
+      "category": "handoff",
+      "title": "Omega Night Auditor",
+      "message": "Omega app.run(night-auditor) completed; 6 task(s)",
+      "handoff": "tirion → omega"
+    },
+    {
+      "id": "E-6be7d739a4",
+      "ts": "2026-12-18T04:49:33.059Z",
+      "jobId": "audit-1797569301341",
+      "event": "handoff",
+      "level": "warn",
+      "agent": "tirion",
+      "category": "handoff",
+      "title": "Tirion orchestration",
+      "message": "Tirion unavailable; deterministic fallback used",
+      "handoff": "tirion → omega"
+    },
+    {
+      "id": "E-74d6306eea",
+      "ts": "2026-12-18T04:49:33.074Z",
+      "jobId": "audit-1797569301341",
+      "event": "approval_required",
+      "level": "warn",
+      "agent": "system",
+      "category": "approval",
+      "title": "Human approval required",
+      "message": "No patch will be applied until approval is recorded in the Repair Approval Center."
+    }
+  ],
+  "scan": {
+    "scannedAt": "2026-12-18T04:48:33.537Z",
+    "scans": [
+      {
+        "name": "outdated_deps",
+        "ok": true,
+        "count": 2,
+        "note": "Found 2 outdated dependency(ies)"
+      },
+      {
+        "name": "npm_audit",
+        "ok": false,
+        "count": 0,
+        "note": "npm audit unavailable: {\n  \"error\": {\n    \"code\": \"ENOLOCK\",\n    \"summary\": \"This command requires an existing lockfile.\",\n    \"detail\": \"Try creating one first with: npm i --package-"
+      },
+      {
+        "name": "todos",
+        "ok": true,
+        "count": 3,
+        "note": "Found 3 TODO/FIXME item(s)"
+      },
+      {
+        "name": "missing_scripts",
+        "ok": true,
+        "count": 0,
+        "note": "Recommended scripts present"
+      },
+      {
+        "name": "missing_tests",
+        "ok": true,
+        "count": 1,
+        "note": "Found 1 untested export(s)"
+      },
+      {
+        "name": "code_patterns",
+        "ok": true,
+        "count": 0,
+        "note": "No static code smell patterns matched"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "F-7d7edde0ca",
+      "type": "outdated_dep",
+      "title": "Outdated dependency chalk",
+      "category": "maintainability",
+      "severity": "low",
+      "trust": "confirmed",
+      "trustLabel": "Confirmed finding",
+      "source": "npm outdated",
+      "observedAt": "2026-12-18T04:48:34.602Z",
+      "evidence": {
+        "type": "outdated_dep",
+        "name": "chalk",
+        "current": null,
+        "wanted": "4.1.2",
+        "latest": "6.0.1",
+        "severity": "low",
+        "scanner": "npm outdated"
+      },
+      "rootCause": "chalk resolves to unknown; the registry reports wanted 4.1.2 and latest 6.0.1. The manifest range or pin is behind the published version.",
+      "recommendedAction": "Review the release notes and update the declared range deliberately; verify with tests and lint rather than blind npm audit fix.",
+      "verification": {
+        "status": "unverified",
+        "label": "Scanner-confirmed; local verification pending",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": null,
+      "line": null
+    },
+    {
+      "id": "F-6d6895174f",
+      "type": "outdated_dep",
+      "title": "Outdated dependency lodash",
+      "category": "maintainability",
+      "severity": "low",
+      "trust": "confirmed",
+      "trustLabel": "Confirmed finding",
+      "source": "npm outdated",
+      "observedAt": "2026-12-18T04:48:34.602Z",
+      "evidence": {
+        "type": "outdated_dep",
+        "name": "lodash",
+        "current": null,
+        "wanted": "4.17.20",
+        "latest": "4.18.1",
+        "severity": "low",
+        "scanner": "npm outdated"
+      },
+      "rootCause": "lodash resolves to unknown; the registry reports wanted 4.17.20 and latest 4.18.1. The manifest range or pin is behind the published version.",
+      "recommendedAction": "Review the release notes and update the declared range deliberately; verify with tests and lint rather than blind npm audit fix.",
+      "verification": {
+        "status": "unverified",
+        "label": "Scanner-confirmed; local verification pending",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": null,
+      "line": null
+    },
+    {
+      "id": "F-ec558f7d00",
+      "type": "todo",
+      "title": "TODO in README.md:5",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "repository static scan (TODO/FIXME)",
+      "observedAt": "2026-12-18T04:48:34.602Z",
+      "evidence": {
+        "type": "todo",
+        "file": "README.md",
+        "line": 5,
+        "tag": "TODO",
+        "text": "(no description)",
+        "scanner": "repository static scan (TODO/FIXME)"
+      },
+      "rootCause": "TODO marker at README.md:5 is a tracked unfinished engineering task: (no description).",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "README.md",
+      "line": 5
+    },
+    {
+      "id": "F-a16f9171ae",
+      "type": "todo",
+      "title": "TODO in src/index.js:2",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "repository static scan (TODO/FIXME)",
+      "observedAt": "2026-12-18T04:48:34.602Z",
+      "evidence": {
+        "type": "todo",
+        "file": "src/index.js",
+        "line": 2,
+        "tag": "TODO",
+        "text": "handle non-number inputs",
+        "scanner": "repository static scan (TODO/FIXME)"
+      },
+      "rootCause": "TODO marker at src/index.js:2 is a tracked unfinished engineering task: handle non-number inputs.",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "src/index.js",
+      "line": 2
+    },
+    {
+      "id": "F-357b6944d4",
+      "type": "todo",
+      "title": "FIXME in src/index.js:7",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "repository static scan (TODO/FIXME)",
+      "observedAt": "2026-12-18T04:48:34.602Z",
+      "evidence": {
+        "type": "todo",
+        "file": "src/index.js",
+        "line": 7,
+        "tag": "FIXME",
+        "text": "sanitize name",
+        "scanner": "repository static scan (TODO/FIXME)"
+      },
+      "rootCause": "FIXME marker at src/index.js:7 is a tracked unfinished engineering task: sanitize name.",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "src/index.js",
+      "line": 7
+    },
+    {
+      "id": "F-0dd3b25b99",
+      "type": "missing_tests",
+      "title": "Untested export greet",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "static test-reference scan",
+      "observedAt": "2026-12-18T04:48:34.602Z",
+      "evidence": {
+        "type": "missing_tests",
+        "name": "greet",
+        "file": "src/index.js",
+        "line": 6,
+        "severity": "medium",
+        "detail": "Export 'greet' is not referenced by any discovered test file (static reference check).",
+        "evidence": {
+          "symbol": "greet",
+          "file": "src/index.js",
+          "line": 6,
+          "testFiles": [
+            "test.js"
+          ]
+        },
+        "scanner": "static test-reference scan"
+      },
+      "rootCause": "The exported symbol \"greet\" in src/index.js is not referenced in any discovered test file (static reference check, no runtime coverage claim).",
+      "recommendedAction": "Add a focused test that exercises greet.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "src/index.js",
+      "line": 6
+    }
+  ],
+  "rootCauses": [
+    {
+      "id": "F-7d7edde0ca",
+      "type": "outdated_dep",
+      "title": "Outdated dependency chalk",
+      "rootCause": "chalk resolves to unknown; the registry reports wanted 4.1.2 and latest 6.0.1. The manifest range or pin is behind the published version.",
+      "recommendedAction": "Review the release notes and update the declared range deliberately; verify with tests and lint rather than blind npm audit fix.",
+      "evidence": "{\"type\":\"outdated_dep\",\"name\":\"chalk\",\"current\":null,\"wanted\":\"4.1.2\",\"latest\":\"6.0.1\",\"severity\":\"low\",\"scanner\":\"npm outdated\"}"
+    },
+    {
+      "id": "F-6d6895174f",
+      "type": "outdated_dep",
+      "title": "Outdated dependency lodash",
+      "rootCause": "lodash resolves to unknown; the registry reports wanted 4.17.20 and latest 4.18.1. The manifest range or pin is behind the published version.",
+      "recommendedAction": "Review the release notes and update the declared range deliberately; verify with tests and lint rather than blind npm audit fix.",
+      "evidence": "{\"type\":\"outdated_dep\",\"name\":\"lodash\",\"current\":null,\"wanted\":\"4.17.20\",\"latest\":\"4.18.1\",\"severity\":\"low\",\"scanner\":\"npm outdated\"}"
+    },
+    {
+      "id": "F-ec558f7d00",
+      "type": "todo",
+      "title": "TODO in README.md:5",
+      "rootCause": "TODO marker at README.md:5 is a tracked unfinished engineering task: (no description).",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "evidence": "{\"type\":\"todo\",\"file\":\"README.md\",\"line\":5,\"tag\":\"TODO\",\"text\":\"(no description)\",\"scanner\":\"repository static scan (TODO/FIXME)\"}"
+    },
+    {
+      "id": "F-a16f9171ae",
+      "type": "todo",
+      "title": "TODO in src/index.js:2",
+      "rootCause": "TODO marker at src/index.js:2 is a tracked unfinished engineering task: handle non-number inputs.",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "evidence": "{\"type\":\"todo\",\"file\":\"src/index.js\",\"line\":2,\"tag\":\"TODO\",\"text\":\"handle non-number inputs\",\"scanner\":\"repository static scan (TODO/FIXME)\"}"
+    },
+    {
+      "id": "F-357b6944d4",
+      "type": "todo",
+      "title": "FIXME in src/index.js:7",
+      "rootCause": "FIXME marker at src/index.js:7 is a tracked unfinished engineering task: sanitize name.",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "evidence": "{\"type\":\"todo\",\"file\":\"src/index.js\",\"line\":7,\"tag\":\"FIXME\",\"text\":\"sanitize name\",\"scanner\":\"repository static scan (TODO/FIXME)\"}"
+    },
+    {
+      "id": "F-0dd3b25b99",
+      "type": "missing_tests",
+      "title": "Untested export greet",
+      "rootCause": "The exported symbol \"greet\" in src/index.js is not referenced in any discovered test file (static reference check, no runtime coverage claim).",
+      "recommendedAction": "Add a focused test that exercises greet.",
+      "evidence": "{\"type\":\"missing_tests\",\"name\":\"greet\",\"file\":\"src/index.js\",\"line\":6,\"severity\":\"medium\",\"detail\":\"Export 'greet' is not referenced by any discovered test file (static reference check).\",\"evidence\":{\"symbol\":\"greet\",\"file\":\"src/index.js\",\"line\":6,\"testFiles\":[\"test.js\"]},\"scanner\":\"static test-reference scan\"}"
+    }
+  ],
+  "plan": [
+    {
+      "id": "task-1",
+      "kind": "report_outdated_dep",
+      "title": "Review outdated dependency undefined",
+      "target": "",
+      "detail": "undefined is undefined (wanted undefined, latest undefined)"
+    },
+    {
+      "id": "task-2",
+      "kind": "report_outdated_dep",
+      "title": "Review outdated dependency undefined",
+      "target": "",
+      "detail": "undefined is undefined (wanted undefined, latest undefined)"
+    },
+    {
+      "id": "task-3",
+      "kind": "report_todo",
+      "title": "Triage undefined in README.md:5",
+      "target": "README.md:5",
+      "detail": ""
+    },
+    {
+      "id": "task-4",
+      "kind": "report_todo",
+      "title": "Triage undefined in src/index.js:2",
+      "target": "src/index.js:2",
+      "detail": ""
+    },
+    {
+      "id": "task-5",
+      "kind": "report_todo",
+      "title": "Triage undefined in src/index.js:7",
+      "target": "src/index.js:7",
+      "detail": ""
+    },
+    {
+      "id": "task-6",
+      "kind": "report_generic",
+      "title": "Review finding 6",
+      "target": "unknown",
+      "detail": "{\"id\":\"F-0dd3b25b99\",\"type\":\"missing_tests\",\"title\":\"Untested export greet\",\"category\":\"maintainability\",\"severity\":\"medium\",\"trust\":\"potential\",\"trustLabel\":\"P"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "repair-add-input-validation",
+      "title": "Validate add() inputs and add regression tests",
+      "summary": "Replace the TODO in add() with an explicit finite-number guard and test non-number rejection.",
+      "risk": "low",
+      "category": "reliability",
+      "requiresApproval": true,
+      "rootCause": "add() concatenates arbitrary inputs because no type check exists; JavaScript coerces strings and arrays instead of rejecting them.",
+      "expectedImpact": "Invalid inputs throw a clear TypeError; valid numeric additions keep working and are covered by new tests.",
+      "files": [
+        "src/index.js",
+        "test.js"
+      ],
+      "status": "proposed",
+      "preconditionMet": true,
+      "blockedReason": null,
+      "diff": "--- a/src/index.js\n+++ b/src/index.js\n@@ -1,5 +1,7 @@\n export function add(a, b) {\n-  // TODO: handle non-number inputs\n+  if (typeof a !== \"number\" || typeof b !== \"number\" || !Number.isFinite(a) || !Number.isFinite(b)) {\n+    throw new TypeError(\"add expects two finite numbers\");\n+  }\n   return a + b;\n }\n \n\n--- a/test.js\n+++ b/test.js\n@@ -6,3 +6,8 @@\n   assert.equal(add(2, 3), 5);\n });\n \n+test(\"add rejects non-number inputs\", () => {\n+  assert.throws(() => add(\"2\", 3), TypeError);\n+  assert.throws(() => add(2, NaN), TypeError);\n+});\n+",
+      "additions": 8,
+      "deletions": 1,
+      "matchingFindingIds": [
+        "F-a16f9171ae"
+      ],
+      "verificationPlan": {
+        "testCommand": "npm test",
+        "lintCommand": "npm run lint",
+        "autoRollbackOnFailure": true,
+        "backupBeforeApply": true
+      }
+    },
+    {
+      "id": "repair-sanitize-greet",
+      "title": "Sanitize greet() input and test escaping",
+      "summary": "Resolve the FIXME by escaping HTML-significant characters before interpolating a name, with tests.",
+      "risk": "low",
+      "category": "security",
+      "requiresApproval": true,
+      "rootCause": "greet() concatenates caller-supplied text directly into a string; unescaped HTML characters can be rendered as markup by a consumer.",
+      "expectedImpact": "Names are HTML-escaped before interpolation; the vulnerable marker is removed and escaping behaviour is covered by tests.",
+      "files": [
+        "src/index.js",
+        "test.js",
+        "test.js"
+      ],
+      "status": "proposed",
+      "preconditionMet": true,
+      "blockedReason": null,
+      "diff": "--- a/src/index.js\n+++ b/src/index.js\n@@ -4,7 +4,12 @@\n }\n \n export function greet(name) {\n-  // FIXME: sanitize name\n-  return \"Hello \" + name;\n+  const safeName = String(name ?? \"\")\n+    .replaceAll(\"&\", \"&amp;\")\n+    .replaceAll(\"<\", \"&lt;\")\n+    .replaceAll(\">\", \"&gt;\")\n+    .replaceAll('\"', \"&quot;\")\n+    .replaceAll(\"'\", \"&#39;\");\n+  return \"Hello \" + safeName;\n }\n \n\n--- a/test.js\n+++ b/test.js\n@@ -1,6 +1,6 @@\n import test from \"node:test\";\n import assert from \"node:assert/strict\";\n-import { add } from \"./src/index.js\";\n+import { add, greet } from \"./src/index.js\";\n \n test(\"add works\", () => {\n   assert.equal(add(2, 3), 5);\n\n--- a/test.js\n+++ b/test.js\n@@ -6,3 +6,8 @@\n   assert.equal(add(2, 3), 5);\n });\n \n+test(\"greet escapes HTML characters\", () => {\n+  assert.equal(greet(\"<script>\"), \"Hello &lt;script&gt;\");\n+  assert.equal(greet(\"A & B\"), \"Hello A &amp; B\");\n+});\n+",
+      "additions": 13,
+      "deletions": 3,
+      "matchingFindingIds": [
+        "F-357b6944d4",
+        "F-0dd3b25b99"
+      ],
+      "verificationPlan": {
+        "testCommand": "npm test",
+        "lintCommand": "npm run lint",
+        "autoRollbackOnFailure": true,
+        "backupBeforeApply": true
+      }
+    },
+    {
+      "id": "repair-readme-todo",
+      "title": "Replace README TODO with maintenance guidance",
+      "summary": "Remove the stale 'Add real tests' TODO and document the existing test and lint commands.",
+      "risk": "low",
+      "category": "maintainability",
+      "requiresApproval": true,
+      "rootCause": "README still claims tests are missing even though test.js exists and npm scripts are declared.",
+      "expectedImpact": "Documentation no longer reports an outdated TODO and points maintainers to the real checks.",
+      "files": [
+        "README.md"
+      ],
+      "status": "proposed",
+      "preconditionMet": true,
+      "blockedReason": null,
+      "diff": "--- a/README.md\n+++ b/README.md\n@@ -2,6 +2,7 @@\n \n This tiny project intentionally contains a few maintenance issues for the Night Shift agents to find.\n \n-## TODO\n-- Add real tests\n+## Maintenance\n+- Tests live in `test.js`; run `npm test`\n+- Lint check: `npm run lint`\n ",
+      "additions": 3,
+      "deletions": 2,
+      "matchingFindingIds": [],
+      "verificationPlan": {
+        "testCommand": "npm test",
+        "lintCommand": "npm run lint",
+        "autoRollbackOnFailure": true,
+        "backupBeforeApply": true
+      }
+    }
+  ],
+  "approval": {
+    "required": true,
+    "approved": false,
+    "approvedAt": null,
+    "repairId": null
+  },
+  "omega": {
+    "model": "nightshift-offline:planner",
+    "offline": true,
+    "source": "offline-default",
+    "appReady": true,
+    "agents": [
+      "night-auditor",
+      "morning-reporter"
+    ],
+    "runs": [
+      {
+        "agent": "night-auditor",
+        "at": "2026-12-18T04:48:35.584Z",
+        "ok": true,
+        "mode": "offline",
+        "model": "nightshift-offline:planner",
+        "durationMs": 799,
+        "taskCount": 6,
+        "outputSummary": "Review outdated dependency undefined | Review outdated dependency undefined | Triage undefined in README.md:5 | Triage undefined in src/index.js:2 | Triage undefined in src/index.js:7",
+        "error": null
+      }
+    ]
+  },
+  "tirion": {
+    "status": "cancelled",
+    "ok": false,
+    "sessionId": "sess_b2e1db3a916e2b6a",
+    "provider": "google",
+    "model": "gemini-3.6-flash",
+    "cost": "-",
+    "durationMs": 57432,
+    "sessionSummary": "turn cancelled",
+    "error": "cancelled",
+    "decisionSource": "deterministic-fallback",
+    "at": "2026-12-18T04:48:35.617Z",
+    "honestStatus": "Tirion unavailable/failed; deterministic fallback used. cancelled",
+    "evidence": "Real headless Tirion session sess_b2e1db3a916e2b6a retrieved with 'tirion sessions show'."
+  },
+  "sonar": {
+    "ok": true,
+    "source": "SonarCloud public API (live fetch)",
+    "authenticated": false,
+    "hostUrl": "https://sonarcloud.io",
+    "projectKey": "nova-hub_night-shift",
+    "branch": "main",
+    "fetchedAt": "2026-12-18T04:48:33.539Z",
+    "qualityGate": {
+      "status": "OK",
+      "conditions": [
+        {
+          "metricKey": "new_reliability_rating",
+          "comparator": "GT",
+          "errorThreshold": "1",
+          "actualValue": "1",
+          "status": "OK"
+        },
+        {
+          "metricKey": "new_security_rating",
+          "comparator": "GT",
+          "errorThreshold": "1",
+          "actualValue": "1",
+          "status": "OK"
+        },
+        {
+          "metricKey": "new_maintainability_rating",
+          "comparator": "GT",
+          "errorThreshold": "1",
+          "actualValue": "1",
+          "status": "OK"
+        },
+        {
+          "metricKey": "new_duplicated_lines_density",
+          "comparator": "GT",
+          "errorThreshold": "3",
+          "actualValue": "0.0",
+          "status": "OK"
+        },
+        {
+          "metricKey": "new_security_hotspots_reviewed",
+          "comparator": "LT",
+          "errorThreshold": "100",
+          "actualValue": "100.0",
+          "status": "OK"
+        }
+      ]
+    },
+    "measures": {
+      "bugs": 0,
+      "vulnerabilities": 0,
+      "codeSmells": 0,
+      "coverage": null,
+      "duplicatedLinesDensity": 0,
+      "duplicatedBlocks": 0,
+      "duplicatedLines": 0,
+      "securityHotspots": 0,
+      "securityHotspotsReviewed": 100,
+      "reliabilityRating": 1,
+      "securityRating": 1,
+      "maintainabilityRating": 1,
+      "securityReviewRating": 1,
+      "ncloc": 1004,
+      "technicalDebtMinutes": 0,
+      "complexity": 261,
+      "cognitiveComplexity": 237,
+      "alertStatus": null
+    },
+    "ratings": {
+      "reliability": "A",
+      "security": "A",
+      "maintainability": "A",
+      "securityReview": "A"
+    },
+    "issues": [],
+    "issuesTotal": 0,
+    "issuesAvailable": true,
+    "hotspots": [],
+    "hotspotsTotal": 0,
+    "hotspotsAvailable": true,
+    "errors": [],
+    "honestStatus": "Live SonarQube/SonarCloud data fetched from the public project API.",
+    "scopeNote": "SonarCloud indexes the GitHub project nova-hub_night-shift on branch 'main'. It does NOT index the local demo workspace; local repairs are verified with tests and re-scans until pushed and scanned."
+  },
+  "sonarAfter": null,
+  "sonarComparison": null,
+  "repair": null,
+  "agentSummary": "",
+  "report": null,
+  "lastError": null
+}

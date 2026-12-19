@@ -1,0 +1,662 @@
+{
+  "mode": "live",
+  "label": "Live local project data",
+  "state": {
+    "version": 1,
+    "runId": "night-shift-1797431760254",
+    "startedAt": "2026-12-16T14:36:00.254Z",
+    "status": "completed",
+    "targetRepo": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo",
+    "demo": true,
+    "maxCycles": 1,
+    "cycleMinutes": 0.05,
+    "cycle": 1,
+    "phase": "sleep",
+    "findings": [
+      {
+        "type": "outdated_dep",
+        "name": "chalk",
+        "current": null,
+        "wanted": "4.1.2",
+        "latest": "6.0.1",
+        "severity": "low"
+      },
+      {
+        "type": "outdated_dep",
+        "name": "lodash",
+        "current": null,
+        "wanted": "4.17.20",
+        "latest": "4.18.1",
+        "severity": "low"
+      },
+      {
+        "type": "todo",
+        "file": "README.md",
+        "line": 5,
+        "tag": "TODO",
+        "text": "(no description)"
+      },
+      {
+        "type": "todo",
+        "file": "src/index.js",
+        "line": 2,
+        "tag": "TODO",
+        "text": "handle non-number inputs"
+      },
+      {
+        "type": "todo",
+        "file": "src/index.js",
+        "line": 7,
+        "tag": "FIXME",
+        "text": "sanitize name"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-1",
+        "kind": "report_outdated_dep",
+        "title": "Review outdated dependency chalk",
+        "target": "chalk",
+        "detail": "chalk is null (wanted 4.1.2, latest 6.0.1)"
+      },
+      {
+        "id": "task-2",
+        "kind": "report_outdated_dep",
+        "title": "Review outdated dependency lodash",
+        "target": "lodash",
+        "detail": "lodash is null (wanted 4.17.20, latest 4.18.1)"
+      },
+      {
+        "id": "task-3",
+        "kind": "report_todo",
+        "title": "Triage TODO in README.md:5",
+        "target": "README.md:5",
+        "detail": "(no description)"
+      },
+      {
+        "id": "task-4",
+        "kind": "report_todo",
+        "title": "Triage TODO in src/index.js:2",
+        "target": "src/index.js:2",
+        "detail": "handle non-number inputs"
+      },
+      {
+        "id": "task-5",
+        "kind": "report_todo",
+        "title": "Triage FIXME in src/index.js:7",
+        "target": "src/index.js:7",
+        "detail": "sanitize name"
+      }
+    ],
+    "currentTaskIndex": 5,
+    "completedTasks": [
+      {
+        "id": "task-1",
+        "kind": "report_outdated_dep",
+        "title": "Review outdated dependency chalk",
+        "target": "chalk",
+        "detail": "Flagged for update review (chalk). Suggested: npm install chalk@latest (after tests).",
+        "at": "2026-12-16T14:36:07.956Z",
+        "error": null
+      },
+      {
+        "id": "task-2",
+        "kind": "report_outdated_dep",
+        "title": "Review outdated dependency lodash",
+        "target": "lodash",
+        "detail": "Flagged for update review (lodash). Suggested: npm install lodash@latest (after tests).",
+        "at": "2026-12-16T14:36:08.474Z",
+        "error": null
+      },
+      {
+        "id": "task-3",
+        "kind": "report_todo",
+        "title": "Triage TODO in README.md:5",
+        "target": "README.md:5",
+        "detail": "Triaged TODO/FIXME (README.md:5) into morning report.",
+        "at": "2026-12-16T14:36:26.497Z",
+        "error": null
+      },
+      {
+        "id": "task-4",
+        "kind": "report_todo",
+        "title": "Triage TODO in src/index.js:2",
+        "target": "src/index.js:2",
+        "detail": "Triaged TODO/FIXME (src/index.js:2) into morning report.",
+        "at": "2026-12-16T14:36:27.014Z",
+        "error": null
+      },
+      {
+        "id": "task-5",
+        "kind": "report_todo",
+        "title": "Triage FIXME in src/index.js:7",
+        "target": "src/index.js:7",
+        "detail": "Triaged TODO/FIXME (src/index.js:7) into morning report.",
+        "at": "2026-12-16T14:36:27.528Z",
+        "error": null
+      }
+    ],
+    "failedTasks": [],
+    "verifications": [
+      {
+        "at": "2026-12-16T14:36:28.054Z",
+        "command": "npm run test --if-present",
+        "ok": true,
+        "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (2.2152ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 140.258"
+      },
+      {
+        "at": "2026-12-16T14:36:29.505Z",
+        "command": "npm run lint --if-present",
+        "ok": true,
+        "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+      },
+      {
+        "at": "2026-12-16T14:36:30.803Z",
+        "command": "node -e \"console.log('night-shift verify ok')\"",
+        "ok": true,
+        "note": "night-shift verify ok"
+      }
+    ],
+    "reports": [
+      {
+        "at": "2026-12-16T14:36:31.544Z",
+        "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797431760254.md",
+        "cycle": 1
+      }
+    ],
+    "lastCompletedStep": "done",
+    "lastError": null,
+    "history": [
+      {
+        "event": "resumed",
+        "at": "2026-12-16T14:36:26.470Z",
+        "fromPhase": "execute",
+        "fromTaskIndex": 2,
+        "totalTasks": 5
+      }
+    ],
+    "lastUpdatedAt": "2026-12-16T14:36:31.554Z",
+    "scanSummary": [
+      {
+        "name": "outdated_deps",
+        "ok": true,
+        "note": "Found 2 outdated dependency(ies)",
+        "count": 2
+      },
+      {
+        "name": "npm_audit",
+        "ok": true,
+        "note": "No vulnerabilities reported (or npm unavailable)",
+        "count": 0
+      },
+      {
+        "name": "todos",
+        "ok": true,
+        "note": "Found 3 TODO/FIXME item(s)",
+        "count": 3
+      },
+      {
+        "name": "missing_scripts",
+        "ok": true,
+        "note": "Recommended scripts present",
+        "count": 0
+      },
+      {
+        "name": "sonarqube",
+        "ok": true,
+        "note": "SonarQube not configured (set SONARQUBE_URL, SONARQUBE_TOKEN, SONARQUBE_PROJECT_KEY to enable)",
+        "count": 0
+      }
+    ],
+    "agentSummary": "Night Shift offline mode: scan complete. Review the morning report for details."
+  },
+  "statePath": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\state\\night-shift-state.json",
+  "logPath": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\runs\\night-shift-1797431760254.log",
+  "logEntries": [
+    {
+      "ts": "2026-12-16T14:36:00.263Z",
+      "level": "info",
+      "message": "Night Shift starting",
+      "data": {
+        "targetRepo": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo",
+        "resumed": false,
+        "runId": "night-shift-1797431760254",
+        "pid": 35948
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:00.269Z",
+      "level": "info",
+      "message": "Fresh run created",
+      "data": {
+        "phase": "scan",
+        "cycle": 1
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:00.271Z",
+      "level": "info",
+      "message": "Model configuration",
+      "data": {
+        "model": "nightshift-offline:planner",
+        "offline": true
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:00.287Z",
+      "level": "info",
+      "message": "Omega app ready",
+      "data": {
+        "agents": [
+          "night-auditor",
+          "morning-reporter"
+        ],
+        "model": "nightshift-offline:planner",
+        "offline": true
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:00.289Z",
+      "level": "step",
+      "message": "Cycle 1 phase=scan"
+    },
+    {
+      "ts": "2026-12-16T14:36:00.291Z",
+      "level": "info",
+      "message": "Scanning target repo",
+      "data": {
+        "targetRepo": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:07.808Z",
+      "level": "info",
+      "message": "Scan complete",
+      "data": {
+        "findings": 5,
+        "scans": [
+          {
+            "name": "outdated_deps",
+            "ok": true,
+            "note": "Found 2 outdated dependency(ies)",
+            "count": 2
+          },
+          {
+            "name": "npm_audit",
+            "ok": true,
+            "note": "No vulnerabilities reported (or npm unavailable)",
+            "count": 0
+          },
+          {
+            "name": "todos",
+            "ok": true,
+            "note": "Found 3 TODO/FIXME item(s)",
+            "count": 3
+          },
+          {
+            "name": "missing_scripts",
+            "ok": true,
+            "note": "Recommended scripts present",
+            "count": 0
+          },
+          {
+            "name": "sonarqube",
+            "ok": true,
+            "note": "SonarQube not configured (set SONARQUBE_URL, SONARQUBE_TOKEN, SONARQUBE_PROJECT_KEY to enable)",
+            "count": 0
+          }
+        ]
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:07.810Z",
+      "level": "step",
+      "message": "Cycle 1 phase=plan"
+    },
+    {
+      "ts": "2026-12-16T14:36:07.812Z",
+      "level": "info",
+      "message": "Planner agent building task list",
+      "data": {
+        "findings": 5
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:07.953Z",
+      "level": "info",
+      "message": "Plan complete",
+      "data": {
+        "tasks": 5
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:07.954Z",
+      "level": "step",
+      "message": "Cycle 1 phase=execute"
+    },
+    {
+      "ts": "2026-12-16T14:36:07.955Z",
+      "level": "step",
+      "message": "Executing task 1/5",
+      "data": {
+        "id": "task-1",
+        "title": "Review outdated dependency chalk",
+        "kind": "report_outdated_dep"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:07.960Z",
+      "level": "info",
+      "message": "Task completed",
+      "data": {
+        "id": "task-1",
+        "title": "Review outdated dependency chalk",
+        "ok": true,
+        "detail": "Flagged for update review (chalk). Suggested: npm install chalk@latest (after tests)."
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:08.470Z",
+      "level": "step",
+      "message": "Cycle 1 phase=execute"
+    },
+    {
+      "ts": "2026-12-16T14:36:08.472Z",
+      "level": "step",
+      "message": "Executing task 2/5",
+      "data": {
+        "id": "task-2",
+        "title": "Review outdated dependency lodash",
+        "kind": "report_outdated_dep"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:08.482Z",
+      "level": "info",
+      "message": "Task completed",
+      "data": {
+        "id": "task-2",
+        "title": "Review outdated dependency lodash",
+        "ok": true,
+        "detail": "Flagged for update review (lodash). Suggested: npm install lodash@latest (after tests)."
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:08.999Z",
+      "level": "step",
+      "message": "Cycle 1 phase=execute"
+    },
+    {
+      "ts": "2026-12-16T14:36:09.002Z",
+      "level": "step",
+      "message": "Executing task 3/5",
+      "data": {
+        "id": "task-3",
+        "title": "Triage TODO in README.md:5",
+        "kind": "report_todo"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:09.004Z",
+      "level": "error",
+      "message": "Simulated crash (pull-the-plug demo). Exiting without cleanup.",
+      "data": {
+        "taskExecutionsThisProcess": 2,
+        "crashAfter": 2,
+        "nextTask": "Triage TODO in README.md:5"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:26.463Z",
+      "level": "info",
+      "message": "Night Shift starting",
+      "data": {
+        "targetRepo": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo",
+        "resumed": true,
+        "runId": "night-shift-1797431760254",
+        "pid": 30224
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:26.475Z",
+      "level": "warn",
+      "message": "Resumed from previous saved state",
+      "data": {
+        "event": "resumed",
+        "at": "2026-12-16T14:36:26.470Z",
+        "fromPhase": "execute",
+        "fromTaskIndex": 2,
+        "totalTasks": 5
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:26.477Z",
+      "level": "info",
+      "message": "Model configuration",
+      "data": {
+        "model": "nightshift-offline:planner",
+        "offline": true
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:26.492Z",
+      "level": "info",
+      "message": "Omega app ready",
+      "data": {
+        "agents": [
+          "night-auditor",
+          "morning-reporter"
+        ],
+        "model": "nightshift-offline:planner",
+        "offline": true
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:26.494Z",
+      "level": "step",
+      "message": "Cycle 1 phase=execute"
+    },
+    {
+      "ts": "2026-12-16T14:36:26.496Z",
+      "level": "step",
+      "message": "Executing task 3/5",
+      "data": {
+        "id": "task-3",
+        "title": "Triage TODO in README.md:5",
+        "kind": "report_todo"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:26.503Z",
+      "level": "info",
+      "message": "Task completed",
+      "data": {
+        "id": "task-3",
+        "title": "Triage TODO in README.md:5",
+        "ok": true,
+        "detail": "Triaged TODO/FIXME (README.md:5) into morning report."
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:27.010Z",
+      "level": "step",
+      "message": "Cycle 1 phase=execute"
+    },
+    {
+      "ts": "2026-12-16T14:36:27.013Z",
+      "level": "step",
+      "message": "Executing task 4/5",
+      "data": {
+        "id": "task-4",
+        "title": "Triage TODO in src/index.js:2",
+        "kind": "report_todo"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:27.021Z",
+      "level": "info",
+      "message": "Task completed",
+      "data": {
+        "id": "task-4",
+        "title": "Triage TODO in src/index.js:2",
+        "ok": true,
+        "detail": "Triaged TODO/FIXME (src/index.js:2) into morning report."
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:27.525Z",
+      "level": "step",
+      "message": "Cycle 1 phase=execute"
+    },
+    {
+      "ts": "2026-12-16T14:36:27.527Z",
+      "level": "step",
+      "message": "Executing task 5/5",
+      "data": {
+        "id": "task-5",
+        "title": "Triage FIXME in src/index.js:7",
+        "kind": "report_todo"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:27.534Z",
+      "level": "info",
+      "message": "Task completed",
+      "data": {
+        "id": "task-5",
+        "title": "Triage FIXME in src/index.js:7",
+        "ok": true,
+        "detail": "Triaged TODO/FIXME (src/index.js:7) into morning report."
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:28.040Z",
+      "level": "step",
+      "message": "Cycle 1 phase=execute"
+    },
+    {
+      "ts": "2026-12-16T14:36:28.048Z",
+      "level": "info",
+      "message": "Execution phase complete",
+      "data": {
+        "completed": 5,
+        "failed": 0
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:28.050Z",
+      "level": "step",
+      "message": "Cycle 1 phase=verify"
+    },
+    {
+      "ts": "2026-12-16T14:36:28.052Z",
+      "level": "info",
+      "message": "Running verification checks"
+    },
+    {
+      "ts": "2026-12-16T14:36:29.290Z",
+      "level": "info",
+      "message": "Verification result",
+      "data": {
+        "at": "2026-12-16T14:36:28.054Z",
+        "command": "npm run test --if-present",
+        "ok": true,
+        "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (2.2152ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 140.258"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:30.597Z",
+      "level": "info",
+      "message": "Verification result",
+      "data": {
+        "at": "2026-12-16T14:36:29.505Z",
+        "command": "npm run lint --if-present",
+        "ok": true,
+        "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:31.190Z",
+      "level": "info",
+      "message": "Verification result",
+      "data": {
+        "at": "2026-12-16T14:36:30.803Z",
+        "command": "node -e \"console.log('night-shift verify ok')\"",
+        "ok": true,
+        "note": "night-shift verify ok"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:31.400Z",
+      "level": "step",
+      "message": "Cycle 1 phase=report"
+    },
+    {
+      "ts": "2026-12-16T14:36:31.402Z",
+      "level": "info",
+      "message": "Reporter agent generating morning summary"
+    },
+    {
+      "ts": "2026-12-16T14:36:31.550Z",
+      "level": "info",
+      "message": "Morning report written",
+      "data": {
+        "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797431760254.md"
+      }
+    },
+    {
+      "ts": "2026-12-16T14:36:31.552Z",
+      "level": "step",
+      "message": "Cycle 1 phase=sleep"
+    },
+    {
+      "ts": "2026-12-16T14:36:31.558Z",
+      "level": "info",
+      "message": "Night Shift completed",
+      "data": {
+        "cycles": 1,
+        "runId": "night-shift-1797431760254"
+      }
+    }
+  ],
+  "reportPath": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797431760254.md",
+  "reportText": "# Night Shift Morning Report\n\n**Run ID:** night-shift-1797431760254\n**Target repo:** C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo\n**Started:** 2026-12-16T14:36:00.254Z\n**Last update:** 2026-12-16T14:36:31.554Z\n**Status:** completed\n**Mood:** Mostly behaved itself.\n\n## What happened while you were asleep\n\n- Findings discovered: **5**\n- Tasks completed: **5**\n- Tasks needing attention: **0**\n- Resume events: **1**\n\n## Morning Reporter summary\n\nNight Shift offline mode: scan complete. Review the morning report for details.\n\n## The 3 AM moment\n\n- 2026-12-16T14:36:26.470Z: process resumed from phase `execute` (task 2/5). No panic. No repeated finished work.\n\n## Findings\n\n- `chalk`: ? -> wanted 4.1.2 (latest 6.0.1)\n- `lodash`: ? -> wanted 4.17.20 (latest 4.18.1)\n- TODO README.md:5 — (no description)\n- TODO src/index.js:2 — handle non-number inputs\n- FIXME src/index.js:7 — sanitize name\n\n## Completed tasks\n\n- [x] Review outdated dependency chalk — Flagged for update review (chalk). Suggested: npm install chalk@latest (after tests).\n- [x] Review outdated dependency lodash — Flagged for update review (lodash). Suggested: npm install lodash@latest (after tests).\n- [x] Triage TODO in README.md:5 — Triaged TODO/FIXME (README.md:5) into morning report.\n- [x] Triage TODO in src/index.js:2 — Triaged TODO/FIXME (src/index.js:2) into morning report.\n- [x] Triage FIXME in src/index.js:7 — Triaged TODO/FIXME (src/index.js:7) into morning report.\n\n## Needs your attention\n\n- Nothing urgent. Go get coffee.\n\n## Verification\n\n- PASS `npm run test --if-present` — > sample-repo@1.0.0 test\n> node --test\n\n✔ add works (2.2152ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 140.258\n- PASS `npm run lint --if-present` — > sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok\n- PASS `node -e \"console.log('night-shift verify ok')\"` — night-shift verify ok\n\n## Honest note\n\n- This run was automated. It logs every step and resumes after interruption, but you should still review changes before merging.\n- Check the SonarQube quality gate before shipping.\n",
+  "available": {
+    "logs": [
+      {
+        "name": "night-shift-1797445029529.log",
+        "path": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\runs\\night-shift-1797445029529.log",
+        "label": "runs/night-shift-1797445029529.log",
+        "mtimeMs": 1797495985310.085,
+        "size": 45153
+      },
+      {
+        "name": "night-shift-1797431760254.log",
+        "path": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\runs\\night-shift-1797431760254.log",
+        "label": "runs/night-shift-1797431760254.log",
+        "mtimeMs": 1797431791558.7979,
+        "size": 7380
+      }
+    ],
+    "reports": [
+      {
+        "name": "morning-report-night-shift-1797445029529.md",
+        "path": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+        "label": "reports/morning-report-night-shift-1797445029529.md",
+        "mtimeMs": 1797494185136.0938,
+        "size": 3189
+      },
+      {
+        "name": "morning-report-night-shift-1797431760254.md",
+        "path": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797431760254.md",
+        "label": "reports/morning-report-night-shift-1797431760254.md",
+        "mtimeMs": 1797431869966.462,
+        "size": 2187
+      }
+    ]
+  },
+  "notes": [
+    "Live data is read from local state, JSONL logs, and generated reports.",
+    "SonarCloud indexes GitHub main, not this local workspace."
+  ]
+}

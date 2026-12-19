@@ -1,0 +1,188 @@
+{
+  "ok": true,
+  "scannedAt": "2026-12-17T08:25:45.854Z",
+  "workspaceLabel": "isolated demo copy of sample-repo",
+  "scans": [
+    {
+      "name": "todos",
+      "ok": true,
+      "count": 3,
+      "note": "Found 3 TODO/FIXME item(s)"
+    },
+    {
+      "name": "missing_scripts",
+      "ok": true,
+      "count": 0,
+      "note": "Recommended scripts present"
+    },
+    {
+      "name": "missing_tests",
+      "ok": true,
+      "count": 1,
+      "note": "Found 1 untested export(s)"
+    },
+    {
+      "name": "code_patterns",
+      "ok": true,
+      "count": 0,
+      "note": "No static code smell patterns matched"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-ec558f7d00",
+      "type": "todo",
+      "title": "TODO in README.md:5",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "repository static scan (TODO/FIXME)",
+      "observedAt": "2026-12-17T08:25:45.855Z",
+      "evidence": {
+        "type": "todo",
+        "file": "README.md",
+        "line": 5,
+        "tag": "TODO",
+        "text": "(no description)",
+        "scanner": "repository static scan (TODO/FIXME)"
+      },
+      "rootCause": "TODO marker at README.md:5 is a tracked unfinished engineering task: (no description).",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "README.md",
+      "line": 5
+    },
+    {
+      "id": "F-a16f9171ae",
+      "type": "todo",
+      "title": "TODO in src/index.js:2",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "repository static scan (TODO/FIXME)",
+      "observedAt": "2026-12-17T08:25:45.855Z",
+      "evidence": {
+        "type": "todo",
+        "file": "src/index.js",
+        "line": 2,
+        "tag": "TODO",
+        "text": "handle non-number inputs",
+        "scanner": "repository static scan (TODO/FIXME)"
+      },
+      "rootCause": "TODO marker at src/index.js:2 is a tracked unfinished engineering task: handle non-number inputs.",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "src/index.js",
+      "line": 2
+    },
+    {
+      "id": "F-357b6944d4",
+      "type": "todo",
+      "title": "FIXME in src/index.js:7",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "repository static scan (TODO/FIXME)",
+      "observedAt": "2026-12-17T08:25:45.855Z",
+      "evidence": {
+        "type": "todo",
+        "file": "src/index.js",
+        "line": 7,
+        "tag": "FIXME",
+        "text": "sanitize name",
+        "scanner": "repository static scan (TODO/FIXME)"
+      },
+      "rootCause": "FIXME marker at src/index.js:7 is a tracked unfinished engineering task: sanitize name.",
+      "recommendedAction": "Triage the marker, implement or schedule the work, and remove the marker only after verification.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "src/index.js",
+      "line": 7
+    },
+    {
+      "id": "F-0dd3b25b99",
+      "type": "missing_tests",
+      "title": "Untested export greet",
+      "category": "maintainability",
+      "severity": "medium",
+      "trust": "potential",
+      "trustLabel": "Potential finding",
+      "source": "static test-reference scan",
+      "observedAt": "2026-12-17T08:25:45.855Z",
+      "evidence": {
+        "type": "missing_tests",
+        "name": "greet",
+        "file": "src/index.js",
+        "line": 6,
+        "severity": "medium",
+        "detail": "Export 'greet' is not referenced by any discovered test file (static reference check).",
+        "evidence": {
+          "symbol": "greet",
+          "file": "src/index.js",
+          "line": 6,
+          "testFiles": [
+            "test.js"
+          ]
+        },
+        "scanner": "static test-reference scan"
+      },
+      "rootCause": "The exported symbol \"greet\" in src/index.js is not referenced in any discovered test file (static reference check, no runtime coverage claim).",
+      "recommendedAction": "Add a focused test that exercises greet.",
+      "verification": {
+        "status": "unverified",
+        "label": "Unverified finding",
+        "checkedAt": null,
+        "note": null
+      },
+      "file": "src/index.js",
+      "line": 6
+    }
+  ],
+  "counts": {
+    "total": 4,
+    "byTrust": {
+      "confirmed": 0,
+      "potential": 4,
+      "resolved": 0,
+      "unverified": 0
+    },
+    "bySeverity": {
+      "high": 0,
+      "medium": 4,
+      "low": 0
+    },
+    "byCategory": {
+      "security": 0,
+      "reliability": 0,
+      "maintainability": 4,
+      "dependencies": 0,
+      "testing": 0
+    },
+    "security": 0,
+    "dependencies": 0,
+    "testing": 1
+  },
+  "auditFindings": [],
+  "workspace": {
+    "label": "isolated demo copy of sample-repo",
+    "path": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\state\\demo-workspace\\sample-repo",
+    "trackedFixtureProtected": true
+  }
+}

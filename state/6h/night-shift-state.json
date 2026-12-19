@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "runId": "night-shift-1797445029529",
+  "startedAt": "2026-12-16T18:17:09.530Z",
+  "status": "running",
+  "targetRepo": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo",
+  "demo": false,
+  "maxCycles": 12,
+  "cycleMinutes": 30,
+  "cycle": 11,
+  "phase": "plan",
+  "findings": [
+    {
+      "type": "outdated_dep",
+      "name": "chalk",
+      "current": null,
+      "wanted": "4.1.2",
+      "latest": "6.0.1",
+      "severity": "low"
+    },
+    {
+      "type": "outdated_dep",
+      "name": "lodash",
+      "current": null,
+      "wanted": "4.17.20",
+      "latest": "4.18.1",
+      "severity": "low"
+    },
+    {
+      "type": "todo",
+      "file": "README.md",
+      "line": 5,
+      "tag": "TODO",
+      "text": "(no description)"
+    },
+    {
+      "type": "todo",
+      "file": "src/index.js",
+      "line": 2,
+      "tag": "TODO",
+      "text": "handle non-number inputs"
+    },
+    {
+      "type": "todo",
+      "file": "src/index.js",
+      "line": 7,
+      "tag": "FIXME",
+      "text": "sanitize name"
+    }
+  ],
+  "tasks": [],
+  "currentTaskIndex": 0,
+  "completedTasks": [
+    {
+      "id": "task-1",
+      "kind": "report_outdated_dep",
+      "title": "Review outdated dependency chalk",
+      "target": "chalk",
+      "detail": "Flagged for update review (chalk). Suggested: npm install chalk@latest (after tests).",
+      "at": "2026-12-16T18:17:26.519Z",
+      "error": null
+    },
+    {
+      "id": "task-2",
+      "kind": "report_outdated_dep",
+      "title": "Review outdated dependency lodash",
+      "target": "lodash",
+      "detail": "Flagged for update review (lodash). Suggested: npm install lodash@latest (after tests).",
+      "at": "2026-12-16T18:17:27.542Z",
+      "error": null
+    },
+    {
+      "id": "task-3",
+      "kind": "report_todo",
+      "title": "Triage TODO in README.md:5",
+      "target": "README.md:5",
+      "detail": "Triaged TODO/FIXME (README.md:5) into morning report.",
+      "at": "2026-12-16T18:17:28.573Z",
+      "error": null
+    },
+    {
+      "id": "task-4",
+      "kind": "report_todo",
+      "title": "Triage TODO in src/index.js:2",
+      "target": "src/index.js:2",
+      "detail": "Triaged TODO/FIXME (src/index.js:2) into morning report.",
+      "at": "2026-12-16T18:17:29.589Z",
+      "error": null
+    },
+    {
+      "id": "task-5",
+      "kind": "report_todo",
+      "title": "Triage FIXME in src/index.js:7",
+      "target": "src/index.js:7",
+      "detail": "Triaged TODO/FIXME (src/index.js:7) into morning report.",
+      "at": "2026-12-16T18:17:30.599Z",
+      "error": null
+    }
+  ],
+  "failedTasks": [],
+  "verifications": [
+    {
+      "at": "2026-12-16T18:17:31.620Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (1.114ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 140.1325"
+    },
+    {
+      "at": "2026-12-16T18:17:32.873Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-16T18:17:33.879Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": true,
+      "note": "night-shift verify ok"
+    },
+    {
+      "at": "2026-12-16T18:47:40.267Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (1.0608ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 112.1448"
+    },
+    {
+      "at": "2026-12-16T18:47:41.328Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-16T18:47:42.251Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": true,
+      "note": "night-shift verify ok"
+    },
+    {
+      "at": "2026-12-16T18:58:33.104Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (2.0218ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 385.068"
+    },
+    {
+      "at": "2026-12-16T18:58:36.575Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-16T18:58:38.722Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": true,
+      "note": "night-shift verify ok"
+    },
+    {
+      "at": "2026-12-17T04:58:49.938Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (1.8479ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 308.6762"
+    },
+    {
+      "at": "2026-12-17T04:58:58.068Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-17T04:59:01.429Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": true,
+      "note": "night-shift verify ok"
+    },
+    {
+      "at": "2026-12-17T05:52:15.875Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.9832ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 105.8841"
+    },
+    {
+      "at": "2026-12-17T05:52:17.269Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-17T05:52:18.151Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": true,
+      "note": "night-shift verify ok"
+    },
+    {
+      "at": "2026-12-17T05:55:34.048Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.5064ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 97.4387"
+    },
+    {
+      "at": "2026-12-17T05:55:35.182Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-17T05:55:36.229Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": true,
+      "note": "night-shift verify ok"
+    },
+    {
+      "at": "2026-12-17T06:25:43.195Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.5778ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 125.0448"
+    },
+    {
+      "at": "2026-12-17T06:25:45.025Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-17T06:25:46.439Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": true,
+      "note": "night-shift verify ok"
+    },
+    {
+      "at": "2026-12-17T06:55:53.778Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.5993ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 93.1255"
+    },
+    {
+      "at": "2026-12-17T06:55:54.808Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-17T06:55:55.704Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": true,
+      "note": "night-shift verify ok"
+    },
+    {
+      "at": "2026-12-17T07:26:06.339Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (5.0618ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 232.8366"
+    },
+    {
+      "at": "2026-12-17T07:26:08.567Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-17T07:26:10.606Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": true,
+      "note": "night-shift verify ok"
+    },
+    {
+      "at": "2026-12-17T07:56:22.089Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (1.5224ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 154.6252"
+    },
+    {
+      "at": "2026-12-17T07:56:23.477Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-17T07:56:24.678Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": true,
+      "note": "night-shift verify ok"
+    }
+  ],
+  "reports": [
+    {
+      "at": "2026-12-16T18:17:34.186Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+      "cycle": 1
+    },
+    {
+      "at": "2026-12-16T18:47:42.578Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+      "cycle": 2
+    },
+    {
+      "at": "2026-12-16T18:58:40.380Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+      "cycle": 3
+    },
+    {
+      "at": "2026-12-17T04:59:02.856Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+      "cycle": 4
+    },
+    {
+      "at": "2026-12-17T05:52:18.454Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+      "cycle": 5
+    },
+    {
+      "at": "2026-12-17T05:55:36.728Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+      "cycle": 6
+    },
+    {
+      "at": "2026-12-17T06:25:46.870Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+      "cycle": 7
+    },
+    {
+      "at": "2026-12-17T06:55:55.994Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+      "cycle": 8
+    },
+    {
+      "at": "2026-12-17T07:26:11.383Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+      "cycle": 9
+    },
+    {
+      "at": "2026-12-17T07:56:25.136Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797445029529.md",
+      "cycle": 10
+    }
+  ],
+  "lastCompletedStep": "scan",
+  "lastError": null,
+  "history": [
+    {
+      "event": "resumed",
+      "at": "2026-12-16T18:58:08.533Z",
+      "fromPhase": "scan",
+      "fromTaskIndex": 0,
+      "totalTasks": 0
+    },
+    {
+      "event": "resumed",
+      "at": "2026-12-17T05:55:26.087Z",
+      "fromPhase": "scan",
+      "fromTaskIndex": 0,
+      "totalTasks": 0
+    }
+  ],
+  "lastUpdatedAt": "2026-12-17T08:27:05.788Z",
+  "scanSummary": [
+    {
+      "name": "outdated_deps",
+      "ok": true,
+      "note": "Found 2 outdated dependency(ies)",
+      "count": 2
+    },
+    {
+      "name": "npm_audit",
+      "ok": true,
+      "note": "No vulnerabilities reported (or npm unavailable)",
+      "count": 0
+    },
+    {
+      "name": "todos",
+      "ok": true,
+      "note": "Found 3 TODO/FIXME item(s)",
+      "count": 3
+    },
+    {
+      "name": "missing_scripts",
+      "ok": true,
+      "note": "Recommended scripts present",
+      "count": 0
+    },
+    {
+      "name": "sonarqube",
+      "ok": true,
+      "note": "SonarQube not configured (set SONARQUBE_URL, SONARQUBE_TOKEN, SONARQUBE_PROJECT_KEY to enable)",
+      "count": 0
+    }
+  ],
+  "agentSummary": "Night Shift offline mode: scan complete. Review the morning report for details."
+}
