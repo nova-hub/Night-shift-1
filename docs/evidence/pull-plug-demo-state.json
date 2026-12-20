@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "runId": "night-shift-1797650958610",
+  "startedAt": "2026-12-19T03:29:18.610Z",
+  "status": "completed",
+  "targetRepo": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo",
+  "demo": true,
+  "maxCycles": 1,
+  "cycleMinutes": 0.05,
+  "cycle": 1,
+  "phase": "sleep",
+  "findings": [
+    {
+      "type": "outdated_dep",
+      "name": "chalk",
+      "current": null,
+      "wanted": "4.1.2",
+      "latest": "6.0.1",
+      "severity": "low"
+    },
+    {
+      "type": "outdated_dep",
+      "name": "lodash",
+      "current": null,
+      "wanted": "4.17.20",
+      "latest": "4.18.1",
+      "severity": "low"
+    },
+    {
+      "type": "todo",
+      "file": "README.md",
+      "line": 5,
+      "tag": "TODO",
+      "text": "(no description)"
+    },
+    {
+      "type": "todo",
+      "file": "src/index.js",
+      "line": 2,
+      "tag": "TODO",
+      "text": "handle non-number inputs"
+    },
+    {
+      "type": "todo",
+      "file": "src/index.js",
+      "line": 7,
+      "tag": "FIXME",
+      "text": "sanitize name"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "kind": "report_outdated_dep",
+      "title": "Review outdated dependency chalk",
+      "target": "chalk",
+      "detail": "chalk is null (wanted 4.1.2, latest 6.0.1)"
+    },
+    {
+      "id": "task-2",
+      "kind": "report_outdated_dep",
+      "title": "Review outdated dependency lodash",
+      "target": "lodash",
+      "detail": "lodash is null (wanted 4.17.20, latest 4.18.1)"
+    },
+    {
+      "id": "task-3",
+      "kind": "report_todo",
+      "title": "Triage TODO in README.md:5",
+      "target": "README.md:5",
+      "detail": "(no description)"
+    },
+    {
+      "id": "task-4",
+      "kind": "report_todo",
+      "title": "Triage TODO in src/index.js:2",
+      "target": "src/index.js:2",
+      "detail": "handle non-number inputs"
+    },
+    {
+      "id": "task-5",
+      "kind": "report_todo",
+      "title": "Triage FIXME in src/index.js:7",
+      "target": "src/index.js:7",
+      "detail": "sanitize name"
+    }
+  ],
+  "currentTaskIndex": 5,
+  "completedTasks": [
+    {
+      "id": "task-1",
+      "kind": "report_outdated_dep",
+      "title": "Review outdated dependency chalk",
+      "target": "chalk",
+      "detail": "Flagged for update review (chalk). Suggested: npm install chalk@latest (after tests).",
+      "at": "2026-12-19T03:29:23.054Z",
+      "error": null
+    },
+    {
+      "id": "task-2",
+      "kind": "report_outdated_dep",
+      "title": "Review outdated dependency lodash",
+      "target": "lodash",
+      "detail": "Flagged for update review (lodash). Suggested: npm install lodash@latest (after tests).",
+      "at": "2026-12-19T03:29:23.572Z",
+      "error": null
+    },
+    {
+      "id": "task-3",
+      "kind": "report_todo",
+      "title": "Triage TODO in README.md:5",
+      "target": "README.md:5",
+      "detail": "Triaged TODO/FIXME (README.md:5) into morning report.",
+      "at": "2026-12-19T03:30:56.034Z",
+      "error": null
+    },
+    {
+      "id": "task-4",
+      "kind": "report_todo",
+      "title": "Triage TODO in src/index.js:2",
+      "target": "src/index.js:2",
+      "detail": "Triaged TODO/FIXME (src/index.js:2) into morning report.",
+      "at": "2026-12-19T03:30:56.555Z",
+      "error": null
+    },
+    {
+      "id": "task-5",
+      "kind": "report_todo",
+      "title": "Triage FIXME in src/index.js:7",
+      "target": "src/index.js:7",
+      "detail": "Triaged TODO/FIXME (src/index.js:7) into morning report.",
+      "at": "2026-12-19T03:30:57.066Z",
+      "error": null
+    }
+  ],
+  "failedTasks": [],
+  "verifications": [
+    {
+      "at": "2026-12-19T03:30:57.581Z",
+      "command": "npm run test --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.9113ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 116.1271"
+    },
+    {
+      "at": "2026-12-19T03:30:58.929Z",
+      "command": "npm run lint --if-present",
+      "ok": true,
+      "note": "> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"
+    },
+    {
+      "at": "2026-12-19T03:31:00.110Z",
+      "command": "node -e \"console.log('night-shift verify ok')\"",
+      "ok": false,
+      "note": "[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"
+    }
+  ],
+  "reports": [
+    {
+      "at": "2026-12-19T03:31:00.625Z",
+      "file": "C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797650958610.md",
+      "cycle": 1
+    }
+  ],
+  "lastCompletedStep": "done",
+  "lastError": null,
+  "history": [
+    {
+      "event": "resumed",
+      "at": "2026-12-19T03:30:56.015Z",
+      "fromPhase": "execute",
+      "fromTaskIndex": 2,
+      "totalTasks": 5
+    }
+  ],
+  "lastUpdatedAt": "2026-12-19T03:31:00.630Z",
+  "scanSummary": [
+    {
+      "name": "outdated_deps",
+      "ok": true,
+      "note": "Found 2 outdated dependency(ies)",
+      "count": 2
+    },
+    {
+      "name": "npm_audit",
+      "ok": false,
+      "note": "npm audit unavailable: {\n  \"error\": {\n    \"code\": \"ENOLOCK\",\n    \"summary\": \"This command requires an existing lockfile.\",\n    \"detail\": \"Try creating one first with: npm i --package-",
+      "count": 0
+    },
+    {
+      "name": "todos",
+      "ok": true,
+      "note": "Found 3 TODO/FIXME item(s)",
+      "count": 3
+    },
+    {
+      "name": "missing_scripts",
+      "ok": true,
+      "note": "Recommended scripts present",
+      "count": 0
+    },
+    {
+      "name": "sonarqube",
+      "ok": true,
+      "note": "SonarQube not configured (set SONARQUBE_URL, SONARQUBE_TOKEN, SONARQUBE_PROJECT_KEY to enable)",
+      "count": 0
+    }
+  ],
+  "agentSummary": "Night Shift offline mode: scan complete. Review the morning report for details."
+}

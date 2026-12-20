@@ -1,0 +1,13 @@
+﻿PULL-THE-PLUG PROOF (Night Shift)
+Run ID: night-shift-1797650958610
+
+03:29:18  INFO  Night Shift starting
+03:29:23  INFO  Task completed
+03:29:23  INFO  Task completed
+03:29:24  ERROR  Simulated crash (pull-the-plug demo). Exiting without cleanup.
+03:30:56  INFO  Night Shift starting
+03:30:56  WARN  Resumed from previous saved state
+03:30:56  INFO  Task completed
+03:30:56  INFO  Task completed
+03:30:57  INFO  Task completed
+03:31:00  INFO  Night Shift completed

@@ -1,0 +1,44 @@
+{"ts":"2026-12-19T03:29:18.617Z","level":"info","message":"Night Shift starting","data":{"targetRepo":"C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo","resumed":false,"runId":"night-shift-1797650958610","pid":23516}}
+{"ts":"2026-12-19T03:29:18.623Z","level":"info","message":"Fresh run created","data":{"phase":"scan","cycle":1}}
+{"ts":"2026-12-19T03:29:18.624Z","level":"info","message":"Model configuration","data":{"model":"nightshift-offline:planner","offline":true,"source":"offline-default","hasGoogleKey":false}}
+{"ts":"2026-12-19T03:29:18.632Z","level":"info","message":"Omega app ready","data":{"agents":["night-auditor","morning-reporter"],"model":"nightshift-offline:planner","offline":true}}
+{"ts":"2026-12-19T03:29:18.635Z","level":"step","message":"Cycle 1 phase=scan"}
+{"ts":"2026-12-19T03:29:18.636Z","level":"info","message":"Scanning target repo","data":{"targetRepo":"C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo"}}
+{"ts":"2026-12-19T03:29:22.976Z","level":"info","message":"Scan complete","data":{"findings":5,"scans":[{"name":"outdated_deps","ok":true,"note":"Found 2 outdated dependency(ies)","count":2},{"name":"npm_audit","ok":false,"note":"npm audit unavailable: {\n  \"error\": {\n    \"code\": \"ENOLOCK\",\n    \"summary\": \"This command requires an existing lockfile.\",\n    \"detail\": \"Try creating one first with: npm i --package-","count":0},{"name":"todos","ok":true,"note":"Found 3 TODO/FIXME item(s)","count":3},{"name":"missing_scripts","ok":true,"note":"Recommended scripts present","count":0},{"name":"sonarqube","ok":true,"note":"SonarQube not configured (set SONARQUBE_URL, SONARQUBE_TOKEN, SONARQUBE_PROJECT_KEY to enable)","count":0}]}}
+{"ts":"2026-12-19T03:29:22.976Z","level":"step","message":"Cycle 1 phase=plan"}
+{"ts":"2026-12-19T03:29:22.977Z","level":"info","message":"Planner agent building task list","data":{"findings":5}}
+{"ts":"2026-12-19T03:29:23.051Z","level":"info","message":"Plan complete","data":{"tasks":5}}
+{"ts":"2026-12-19T03:29:23.052Z","level":"step","message":"Cycle 1 phase=execute"}
+{"ts":"2026-12-19T03:29:23.053Z","level":"step","message":"Executing task 1/5","data":{"id":"task-1","title":"Review outdated dependency chalk","kind":"report_outdated_dep"}}
+{"ts":"2026-12-19T03:29:23.058Z","level":"info","message":"Task completed","data":{"id":"task-1","title":"Review outdated dependency chalk","ok":true,"detail":"Flagged for update review (chalk). Suggested: npm install chalk@latest (after tests)."}}
+{"ts":"2026-12-19T03:29:23.569Z","level":"step","message":"Cycle 1 phase=execute"}
+{"ts":"2026-12-19T03:29:23.571Z","level":"step","message":"Executing task 2/5","data":{"id":"task-2","title":"Review outdated dependency lodash","kind":"report_outdated_dep"}}
+{"ts":"2026-12-19T03:29:23.576Z","level":"info","message":"Task completed","data":{"id":"task-2","title":"Review outdated dependency lodash","ok":true,"detail":"Flagged for update review (lodash). Suggested: npm install lodash@latest (after tests)."}}
+{"ts":"2026-12-19T03:29:24.086Z","level":"step","message":"Cycle 1 phase=execute"}
+{"ts":"2026-12-19T03:29:24.087Z","level":"step","message":"Executing task 3/5","data":{"id":"task-3","title":"Triage TODO in README.md:5","kind":"report_todo"}}
+{"ts":"2026-12-19T03:29:24.088Z","level":"error","message":"Simulated crash (pull-the-plug demo). Exiting without cleanup.","data":{"taskExecutionsThisProcess":2,"crashAfter":2,"nextTask":"Triage TODO in README.md:5"}}
+{"ts":"2026-12-19T03:30:56.004Z","level":"info","message":"Night Shift starting","data":{"targetRepo":"C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\sample-repo","resumed":true,"runId":"night-shift-1797650958610","pid":19648}}
+{"ts":"2026-12-19T03:30:56.017Z","level":"warn","message":"Resumed from previous saved state","data":{"event":"resumed","at":"2026-12-19T03:30:56.015Z","fromPhase":"execute","fromTaskIndex":2,"totalTasks":5}}
+{"ts":"2026-12-19T03:30:56.018Z","level":"info","message":"Model configuration","data":{"model":"nightshift-offline:planner","offline":true,"source":"offline-default","hasGoogleKey":false}}
+{"ts":"2026-12-19T03:30:56.028Z","level":"info","message":"Omega app ready","data":{"agents":["night-auditor","morning-reporter"],"model":"nightshift-offline:planner","offline":true}}
+{"ts":"2026-12-19T03:30:56.031Z","level":"step","message":"Cycle 1 phase=execute"}
+{"ts":"2026-12-19T03:30:56.032Z","level":"step","message":"Executing task 3/5","data":{"id":"task-3","title":"Triage TODO in README.md:5","kind":"report_todo"}}
+{"ts":"2026-12-19T03:30:56.039Z","level":"info","message":"Task completed","data":{"id":"task-3","title":"Triage TODO in README.md:5","ok":true,"detail":"Triaged TODO/FIXME (README.md:5) into morning report."}}
+{"ts":"2026-12-19T03:30:56.552Z","level":"step","message":"Cycle 1 phase=execute"}
+{"ts":"2026-12-19T03:30:56.553Z","level":"step","message":"Executing task 4/5","data":{"id":"task-4","title":"Triage TODO in src/index.js:2","kind":"report_todo"}}
+{"ts":"2026-12-19T03:30:56.558Z","level":"info","message":"Task completed","data":{"id":"task-4","title":"Triage TODO in src/index.js:2","ok":true,"detail":"Triaged TODO/FIXME (src/index.js:2) into morning report."}}
+{"ts":"2026-12-19T03:30:57.064Z","level":"step","message":"Cycle 1 phase=execute"}
+{"ts":"2026-12-19T03:30:57.065Z","level":"step","message":"Executing task 5/5","data":{"id":"task-5","title":"Triage FIXME in src/index.js:7","kind":"report_todo"}}
+{"ts":"2026-12-19T03:30:57.068Z","level":"info","message":"Task completed","data":{"id":"task-5","title":"Triage FIXME in src/index.js:7","ok":true,"detail":"Triaged TODO/FIXME (src/index.js:7) into morning report."}}
+{"ts":"2026-12-19T03:30:57.574Z","level":"step","message":"Cycle 1 phase=execute"}
+{"ts":"2026-12-19T03:30:57.578Z","level":"info","message":"Execution phase complete","data":{"completed":5,"failed":0}}
+{"ts":"2026-12-19T03:30:57.579Z","level":"step","message":"Cycle 1 phase=verify"}
+{"ts":"2026-12-19T03:30:57.579Z","level":"info","message":"Running verification checks"}
+{"ts":"2026-12-19T03:30:58.718Z","level":"info","message":"Verification result","data":{"at":"2026-12-19T03:30:57.581Z","command":"npm run test --if-present","ok":true,"note":"> sample-repo@1.0.0 test\n> node --test\n\n✔ add works (0.9113ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 116.1271"}}
+{"ts":"2026-12-19T03:30:59.894Z","level":"info","message":"Verification result","data":{"at":"2026-12-19T03:30:58.929Z","command":"npm run lint --if-present","ok":true,"note":"> sample-repo@1.0.0 lint\n> node -e \"console.log('lint ok')\"\n\nlint ok"}}
+{"ts":"2026-12-19T03:31:00.332Z","level":"info","message":"Verification result","data":{"at":"2026-12-19T03:31:00.110Z","command":"node -e \"console.log('night-shift verify ok')\"","ok":false,"note":"[eval]:1\r\n\"console.log('night-shift\r\n^^^^^^^^^^^^^^^^^^^^^^^^^\r\nUnterminated string constant\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at makeContextifyScript (node:internal/vm:194:14)\r\n    at compileScript (node:internal/process/execution:388:10)\r\n    at evalTypeScript (node:internal/process"}}
+{"ts":"2026-12-19T03:31:00.537Z","level":"step","message":"Cycle 1 phase=report"}
+{"ts":"2026-12-19T03:31:00.538Z","level":"info","message":"Reporter agent generating morning summary"}
+{"ts":"2026-12-19T03:31:00.627Z","level":"info","message":"Morning report written","data":{"file":"C:\\Users\\shahi\\OneDrive\\Documents\\Default Project\\night-shift-hackathon\\reports\\morning-report-night-shift-1797650958610.md"}}
+{"ts":"2026-12-19T03:31:00.628Z","level":"step","message":"Cycle 1 phase=sleep"}
+{"ts":"2026-12-19T03:31:00.632Z","level":"info","message":"Night Shift completed","data":{"cycles":1,"runId":"night-shift-1797650958610"}}
